@@ -1,0 +1,61 @@
+# AGENTS.md
+
+Guidance for AI coding agents (Claude Code, Codex, etc.) working in this repository.
+
+## Project goal
+
+`retrogram` is a Rust desktop app (egui/eframe) that replicates, 1:1, how classic Instagram (Android 7.1.0, 2015) applied filters and edits to a photo. You drag and drop a photo, pick one of the 27 filters + Normal, set the filter strength, use the Edit tools (Lux, Brightness, Contrast, Structure, Warmth, Saturation, Color, Fade, Highlights, Shadows, Vignette, Tilt Shift, Sharpen), and export.
+
+"1:1" means the filter math is a port of Instagram's **actual GLSL**, which was decrypted from the APK. Don't hand-tune a filter. If output looks wrong, diff the Rust against `extracted/shaders/<Name>.glsl`.
+
+## Commands
+
+```sh
+cargo run --release --bin extract        # FIRST RUN: ref/ -> assets/filters (textures) + extracted/shaders (GLSL)
+cargo run --release                      # the app (optionally: -- <photo>)
+cargo test                               # unit tests (no assets needed)
+cargo test <name_substring>              # single test, e.g. `cargo test identity_cube`
+cargo clippy --all-targets -- -D warnings
+cargo fmt
+# visual checks (need assets/): write a grid PNG of every filter / every tool
+cargo run --release --example contact_sheet -- <photo> out.png [tile px]
+cargo run --release --example tools_sheet   -- <photo> out.png
+```
+
+Dev builds use `opt-level = 1` (deps at 3), so `cargo run` is usable. Use `--release` for timing.
+
+## Architecture
+
+- `src/lib.rs`: the library (engine + extraction). `src/main.rs`, `src/app.rs`, `src/worker.rs`: the GUI binary. `src/bin/extract.rs`: the extractor.
+- **Engine (`src/engine/`)**: a CPU emulation of the GL pipeline.
+  - `Frame` is an 8-bit RGB image, the equivalent of an RGBA8 framebuffer. Each pass maps one `Frame` to a new one and quantizes in between, as the GPU did.
+  - `Frame::map_pixels` gives each pixel GL `staticTexCoord` `(s, t)` with **t pointing up** (t = 0 is the bottom row). The shaders depend on this: Ludwig/Slumber's "bottom" gradient, and the "flip y to match iOS" lines in Earlybird, Toaster and Perpetua.
+  - `Lut` emulates `texture2D` with `GL_LINEAR` + `CLAMP_TO_EDGE`. Texture row 0 (the top of the PNG) is at v = 0.
+  - `glsl.rs` holds the GLSL built-ins plus Instagram's preprocessor macros (`OVERLAY_1D/RGB/2D/2D_SAMPLE`, quoted at the top of the file), `ig_texture3D` (33³ cube) and the grain `rand`.
+  - `filters.rs` has one `match` arm per filter, ported line by line. The texture bindings (uniform → PNG) come from texture paths in `classes.dex`.
+  - `tools.rs` ports `BasicAdjust`, `BlurredLumAdjust`, `StarLight` (Lux = CLAHE) and `Laplacian` (Structure). `blur.rs` has the Gaussian and the exact tilt-shift shader (`BlurDynamicFixedLoop`).
+  - `pipeline.rs` defines `Settings`, stored in Instagram's slider units (−100..100 / 0..100), and `render()`. Pass order: Lux → Filter (strength) → Sharpen/Highlights/Shadows → Structure → Basic adjust → Tilt shift → Border.
+- **GUI**: `worker.rs` runs on a render thread and coalesces preview requests to the latest one. Previews render at 1080 px, Instagram's upload size. Export renders the full-res source on its own thread. `app.rs` is the immediate-mode UI with a FILTER/EDIT tab, a thumbnail strip, drag-and-drop, Space or press-and-hold to compare with the original, and click/drag to place the tilt-shift focus.
+- Assets are loaded at runtime from `assets/filters` (`Assets::locate` also checks `$RETROGRAM_ASSETS`, the exe dir and the crate root) and looked up by relative path, e.g. `"amaro/map.png"`.
+
+## How the originals were recovered (`ref/` → `extracted/`)
+
+`ref/` holds four unpacked Instagram APKs (1.1.2, 4.2.2, 6.12.2, 7.1.0). They are read-only, so never modify them.
+
+- **Shaders**: `libscrambler.so` (6.x/7.x), `libinstagram_jni.so` (4.x) and `libjni.so` (1.x) store each GLSL shader as a NUL-terminated string. The strings use a monoalphabetic substitution cipher, and the key is a 128-entry `u32` table in the same `.so` (`plain = table[cipher]`). See `src/extract/scrambler.rs`. The 60 decrypted 7.1.0 blobs are in alphabetical shader-name order, the same order as the plaintext `std::map` keys. Each name was checked against its uniforms.
+- **The same table also scrambles API credentials** in those libs. The extractor only keeps strings that look like GLSL. Never decode, print or store the others, and never read `assets/api_key.txt`.
+- **Macros**: the `FilterPreprocessor` macro bodies are plaintext in `libglcommon.so`.
+- **Textures**: `.pkm` files are ETC1 (`src/extract/etc1.rs`) and are decoded to `.png` on extraction. Texture sizes: 256×1 = curve, 256×3 = per-channel curves (rows R,G,B, sampled at v = .16666/.5/.83333), 256×256 = 2D blend map (x = blend, y = base), 33×1089 = 3D cube.
+- 1.x/4.x shaders can be decrypted the same way (with a different table offset) if older filter variants are wanted.
+
+## Known approximations (search the code for `APPROX:`)
+
+Some inputs were generated by Java or native code that isn't in the shaders:
+
+- The Highlights/Shadows `splines` texture
+- Blur radii for sharpen/shadows/structure
+- The Lux CLAHE clip limit
+- Structure's `localLaplacian` detail map
+- The Color-tool swatch RGB vectors and their intensity scaling
+
+Everything else is a direct port. If the decompiled Java (`classes.dex`) is ever analyzed, replace these first.

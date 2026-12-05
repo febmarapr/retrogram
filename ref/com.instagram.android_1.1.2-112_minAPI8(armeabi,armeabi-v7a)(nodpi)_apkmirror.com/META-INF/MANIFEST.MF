@@ -1,0 +1,2980 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_31 (Apple Inc.)
+
+Name: res/drawable-xhdpi/list_checkbox_unchecked_active.png
+SHA1-Digest: LxcMFi7qp1333HF1iNIl2HaMSCA=
+
+Name: assets/filters/shared/border_white.png
+SHA1-Digest: 9A25R3GiOyw1kPZ+8/6mh2EZ39U=
+
+Name: res/drawable/facebook_icon.png
+SHA1-Digest: 9jTbeG4b8nJZlZss16UPfagqlUs=
+
+Name: res/drawable-hdpi/ic_focus_failed.9.png
+SHA1-Digest: cVzb6IAt8/+xuRBhwBCC4Vx82Ao=
+
+Name: res/drawable-hdpi/list_checkbox_checked_default.png
+SHA1-Digest: Eno+er6S68hNLmAm5VGIjX1tePs=
+
+Name: res/drawable-xhdpi/camera_crop_button_accept_default_pressed.9.p
+ ng
+SHA1-Digest: P97zIh8vCKVjNi7/xqdJNy22tbc=
+
+Name: res/drawable-xhdpi/firstlaunch_branding.png
+SHA1-Digest: WVH58XhjOp31ZKL4q+2QZXs+oi0=
+
+Name: assets/filters/hefe/gradient_map.png
+SHA1-Digest: JAT98PpV4jjhpWS1jxBosCwW2+8=
+
+Name: res/drawable-mdpi/action_bar_glyph_next_default.png
+SHA1-Digest: FGV0eOQHR0jsIR0Fk5ixOdfSN2E=
+
+Name: res/drawable-hdpi/camera_edit_filter_earlybird_default.png
+SHA1-Digest: D2QGm0XX6gAx81yfDNOXgPH2RyE=
+
+Name: res/drawable-hdpi/camera_crop_width.png
+SHA1-Digest: IFmITkLKNosojhv1LUGmoz9aUAE=
+
+Name: res/layout/row_venue.xml
+SHA1-Digest: KO+vJYxXYN/v2I3/+F77UDrRxaE=
+
+Name: res/drawable-mdpi/button_large_green_disabled.9.png
+SHA1-Digest: x5rg2jz8WymyBgWNh4Ej//FFEgE=
+
+Name: res/layout/row_suggested_user.xml
+SHA1-Digest: BTTeIeN1JbuQcErHRZgwKdOkgwQ=
+
+Name: res/drawable-mdpi/camera_bg_tile.png
+SHA1-Digest: q5W7Ge/AKXQF4jEkrIejFbrD5/Y=
+
+Name: res/layout/row_search_venue.xml
+SHA1-Digest: GoorkkbWxL9DadyY54jZtthbMO8=
+
+Name: res/drawable-mdpi/camera_edit_filter_walden_selected.png
+SHA1-Digest: pAcEI8SCDmp+5rbH4Ye+vQ/QIDo=
+
+Name: res/drawable-hdpi/filter_icon_1977.png
+SHA1-Digest: dteilLIzQdPtLNnqEJ5U4KSzHaE=
+
+Name: res/drawable-hdpi/camera_edit_tiltshift_glyph_bar.png
+SHA1-Digest: NH3XORH8x/+Pxo4nUVNs5v8f5y8=
+
+Name: res/drawable-mdpi/camera_edit_filter_background_repeat_horizonta
+ l.png
+SHA1-Digest: q/blXRiLciusxlUqwgGMrjAamRs=
+
+Name: res/drawable-hdpi/tab_bar_button_bg_tile_horizontal_enabled.png
+SHA1-Digest: fRia+hkDPCyDaevmdyK2UpH+rtQ=
+
+Name: res/drawable-mdpi/tab_bar_glyph_feed.png
+SHA1-Digest: /eLfFnJbpmWPcGYeXTXaTzaTIK0=
+
+Name: res/drawable-mdpi/camera_edit_filter_amaro_selected.png
+SHA1-Digest: pj4v9nwvU7hCDZ0oetl+eTmm28o=
+
+Name: res/drawable-mdpi/action_bar_dark_left_button_enabled_pressed.9.
+ png
+SHA1-Digest: k8TtEDXIzfK6rjlfVcKSB9oUaNg=
+
+Name: res/drawable-mdpi/tab_bar_button_right_selected_pressed.png
+SHA1-Digest: AYChdZ03wSNlaGCPBNcTgG+WI1E=
+
+Name: res/drawable-xhdpi/tab_bar_glyph_popular.png
+SHA1-Digest: CfmU9d2xr8b32el+KH6iHl4frdM=
+
+Name: res/drawable-mdpi/button_large_green.9.png
+SHA1-Digest: ICBRii01zKBEMwA6ukKtfe7Bupg=
+
+Name: res/drawable-hdpi/tab_bar_button_left_enabled.png
+SHA1-Digest: S48B2Lr6m5PokLB1i7X1PHBrpUU=
+
+Name: res/drawable-hdpi/filter_icon_brannan.png
+SHA1-Digest: GL4yLf5KIZ65auPaTGKUR8sTclQ=
+
+Name: res/drawable-hdpi/camera_edit_filter_xpro_default.png
+SHA1-Digest: oY51ZzcBb/t34gjrn+aai3qa9Tc=
+
+Name: res/drawable-hdpi/location_glyph_add_spot.png
+SHA1-Digest: PO1grDiIXfqJkaltyve+qY7mgpY=
+
+Name: res/drawable-mdpi/action_bar_glyph_lux_on.png
+SHA1-Digest: HhNldu7vRIi4BRbMr+ZQ7TfnhrM=
+
+Name: res/drawable-hdpi/camera_edit_filter_lofi_selected.png
+SHA1-Digest: ZeUgA40EtRsyHyL7iAKhcySn+xg=
+
+Name: res/drawable-hdpi/action_bar_dark_left_button_enabled_pressed.9.
+ png
+SHA1-Digest: QhvU5u4aEAeLT0JA2te7HevqhgU=
+
+Name: res/drawable-hdpi/filter_picker_highlight.png
+SHA1-Digest: gvzsh5AdWhNYDDkiNcl+7oapgac=
+
+Name: assets/filters/shared/blackboard.pkm
+SHA1-Digest: iAxCrrKQEfweEhw5rTewLzQeV5Y=
+
+Name: res/drawable-mdpi/camera_edit_filter_nashville_default.png
+SHA1-Digest: HimGRPfUgS8kUfi/Dhy+glicUdg=
+
+Name: res/drawable-hdpi/camera_edit_filter_sierra_selected.png
+SHA1-Digest: ZUwa5niSdkN6wxRkkPapY0MiElU=
+
+Name: res/drawable-hdpi/signup_glyph_avatar.png
+SHA1-Digest: kEPSR3kXoeO7zO80s7cMd58QTD4=
+
+Name: assets/filters/shared/black_overlay_map.png
+SHA1-Digest: 9HTY6rsjnq99Zwzok/HrxLBgGEY=
+
+Name: templates/release-notes.vm
+SHA1-Digest: GN1CN526/OsPkNk4hNeHsdd7z1E=
+
+Name: res/drawable-xhdpi/button_toggle_selected.9.png
+SHA1-Digest: qB/Vz/hZoQZxTx6r3rH/S+S1UAM=
+
+Name: res/drawable-hdpi/filter_icon_sutro.png
+SHA1-Digest: S0caDIDxUN0UT4a3Xs/23maY9eo=
+
+Name: res/drawable/button_large_green_bg.xml
+SHA1-Digest: wxETGiIcTA+xlwR3H4xqPuddrvg=
+
+Name: res/drawable-mdpi/stream_photo_header_glyph_location_undefined.p
+ ng
+SHA1-Digest: f65DS+esdHA+E72SOhmbQVKhDp8=
+
+Name: res/drawable-xhdpi/tab_bar_button_bg_tile_horizontal_selected.pn
+ g
+SHA1-Digest: A2T2yspFwDEx6RUSsLQuJImFM6Q=
+
+Name: res/layout/row_no_results.xml
+SHA1-Digest: hdMwa/VYrQMKHh/e49RsGvxyiYc=
+
+Name: res/drawable-hdpi-v11/notification_icon.png
+SHA1-Digest: gqdzPkeyPPgalLlgZeNDZAtRhh8=
+
+Name: res/drawable-mdpi/button_large_blue_pressed.9.png
+SHA1-Digest: +zLBLexomGgU/8tnKQxkv1KO5R4=
+
+Name: assets/static_images/25.png
+SHA1-Digest: cJC5rXcmXciqMFsa/x4wvQuWqvE=
+
+Name: res/drawable-hdpi/stream_photo_location.png
+SHA1-Digest: S6YOZASO7IUrcRjd8OIXlyahcH4=
+
+Name: lib/armeabi/libjni.so
+SHA1-Digest: rU15IQoHtTrhXXZtjDRKVhGMcGs=
+
+Name: res/drawable-mdpi/camera_shoot_buttonbar_button_default.png
+SHA1-Digest: VtQrtZiM/AUii3YwkMVXqlWZiAs=
+
+Name: res/layout/fragment_sign_up.xml
+SHA1-Digest: F3rDX7xw0TvzLNaQIma+Hc7GOKM=
+
+Name: res/drawable-mdpi/row_powered_by_foursquare.png
+SHA1-Digest: 1Om+FRX8sLp0NaDBycHNgaObUJc=
+
+Name: assets/static_images/28.png
+SHA1-Digest: 7GWbSHSpP4iDMGEQVFFJ6ClK860=
+
+Name: res/drawable-hdpi/ic_focus_focusing.9.png
+SHA1-Digest: UTGCUVGwnnmg+EawkMkUlPaUgUQ=
+
+Name: res/drawable-xhdpi/action_bar_glyph_more.png
+SHA1-Digest: 4Gt9yroC+GEL4Kf0YKWdNSdksJI=
+
+Name: res/drawable/stream_photo_activity_button_comment.xml
+SHA1-Digest: 57DIneiRz8a/HvvYJ2Qb08Uy6Fk=
+
+Name: res/drawable-xhdpi/action_bar_glyph_lux.png
+SHA1-Digest: s+bMswaLTKIO0G+IzGSLJRerhiE=
+
+Name: res/layout/layout_nav_bar.xml
+SHA1-Digest: I7G9J60pdPjMIpQbhnuSRAxLLsA=
+
+Name: res/layout/row_search_edit_text.xml
+SHA1-Digest: byvzDMX6+WLbhVcpVAx8X+YzVhI=
+
+Name: assets/static_images/26.png
+SHA1-Digest: tPuXLzka3kuQAtGsyA58WY4p2Wk=
+
+Name: res/drawable-xhdpi/comment_input_background.9.png
+SHA1-Digest: G6K0wCgX5fP7Nhfgg9jraLB4qxQ=
+
+Name: res/drawable-hdpi/action_bar_glyph_more.png
+SHA1-Digest: iHrA9tlNe9t68rkJPB76hpYw2cY=
+
+Name: res/drawable-mdpi/camera_edit_filter_rise_selected.png
+SHA1-Digest: Fvp/FASw41utFi9cR/31lkvFmx0=
+
+Name: res/drawable-xhdpi/textfield_search_selected_holo_dark.9.png
+SHA1-Digest: mm6UMfTQ347MA1ZBhwgRXLUQPn8=
+
+Name: res/drawable-hdpi/camera_glyph_browse.png
+SHA1-Digest: TQY5J6/8x7fzE3R7vbbkDNEie/k=
+
+Name: res/drawable-xhdpi/camera_edit_filter_rise_selected.png
+SHA1-Digest: dXHH6Nikwcm4Orhia0nN8HaOzhk=
+
+Name: res/drawable-hdpi/action_bar_glyph_done.png
+SHA1-Digest: NQy8zMXU13FO1M5SPLo53781L7E=
+
+Name: res/drawable-mdpi/camera_edit_filter_brannan_default.png
+SHA1-Digest: QQkiTbCgzjyrH0yCQz6hmPlY894=
+
+Name: res/drawable-xhdpi/tab_bar_glyph_profile.png
+SHA1-Digest: Ry9MjD9Bgam+gdfKWd/rSg/mXPc=
+
+Name: res/drawable-mdpi/action_bar_glyph_frame_on.png
+SHA1-Digest: IG3S+3b3P6EwftO48VX0Fde5MBM=
+
+Name: res/drawable-hdpi/button_small_green.9.png
+SHA1-Digest: kNohdBlvwNesCUSrSdN1SMpmKOA=
+
+Name: assets/static_images/29.png
+SHA1-Digest: AV2vovVVS/+zmtc/XGpDiIUXeEM=
+
+Name: res/drawable-mdpi/tab_bar_glyph_popular.png
+SHA1-Digest: xjvUuYmWxxVoWNfi3aIU0dLsr+I=
+
+Name: res/drawable-xhdpi/camera_shoot_buttonbar_bg_repeat_horizontal.p
+ ng
+SHA1-Digest: N0c5/dWXt+MawqF/CuuQLQAjVjA=
+
+Name: res/drawable-hdpi/camera_crop_height.png
+SHA1-Digest: zp+MzJF8M7bZD/KM2+gYESMnWc4=
+
+Name: res/drawable/tab_bar_button_bg_tile_horizontal.xml
+SHA1-Digest: R/+WtfCHq8MgcqPW/mD9Axim9FE=
+
+Name: res/drawable-mdpi/camera_edit_filter_kelvin_default.png
+SHA1-Digest: mUQe/naU0tgQNw9t9dqdIO9L/PI=
+
+Name: res/drawable-xhdpi/profile_header_avatar_overlay.png
+SHA1-Digest: Bz6g+nDIi+5B6uyYjXKbWyooIDg=
+
+Name: assets/filters/lo_fi/border.png
+SHA1-Digest: 9W8yUD0kH2k/7BfDlsjWqaJIOhQ=
+
+Name: res/drawable-xhdpi/action_bar_glyph_search.png
+SHA1-Digest: B6Vns/4+TttI09kG/oyvRfTv2mc=
+
+Name: res/drawable-xhdpi/button_toggle_default_pressed.9.png
+SHA1-Digest: C86kesxJC4HbwYOLiTkM8GdvQYs=
+
+Name: res/drawable-hdpi/stream_photo_actions_button_more_default.png
+SHA1-Digest: nPJ3hwWGZOqh6vlSXuiw2f4bFFk=
+
+Name: res/drawable-xhdpi/location_glyph_search.png
+SHA1-Digest: 664gcHpIsLoi8R3WTUPnwIb2/TE=
+
+Name: res/drawable/tab_bar_button_camera_left.xml
+SHA1-Digest: 2wTAQL1VbrARoo3B3+Q/KuaYd1k=
+
+Name: res/drawable-hdpi/tab_bar_divider.png
+SHA1-Digest: hHkMY6DfhVrE3pFvoJMJ4pMcFys=
+
+Name: res/drawable/camera_crop_button_cancel.xml
+SHA1-Digest: +slFhXREqpRdgZiZt3je4CCvVLA=
+
+Name: res/drawable-hdpi/action_bar_dark_right_button_enabled_pressed.9
+ .png
+SHA1-Digest: +9pJJm4Egy0xbdHIwveAKU+iHg0=
+
+Name: res/drawable-mdpi/signup_glyph_avatar.png
+SHA1-Digest: 5JNLfq+3IpHVK9THnMzg0IXJXfQ=
+
+Name: res/drawable/button_large_blue_bg.xml
+SHA1-Digest: bIT+GBDhl78VeQKaoymcKn+R6Ok=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal3.p
+ ng
+SHA1-Digest: kvskxa3Nn8AgRPbovZR+Lww2pcc=
+
+Name: assets/filters/earlybird/curves_map.png
+SHA1-Digest: PMImK0TJ2VaoZ6u1SaEX9G55W/0=
+
+Name: res/drawable-mdpi/tab_bar_button_bg_tile_horizontal_enabled_pres
+ sed.png
+SHA1-Digest: AfBAsigmRS3ZFOieqO3NE60y37w=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_like_default_pres
+ sed.png
+SHA1-Digest: srnRlvhATrxhAJG9w392Z8N4XOQ=
+
+Name: res/drawable-xhdpi/location_glyph_add_spot.png
+SHA1-Digest: 3cLJC2Cq8Jr85S0ro86t/wDS9mo=
+
+Name: res/drawable-xhdpi/location_poweredby.png
+SHA1-Digest: TUig9cLXtljx61maGyUCIkj8Edo=
+
+Name: res/drawable-hdpi/action_bar_glyph_refresh_spinner.png
+SHA1-Digest: qqmQfh+85gY1ivzuDmnN1Roi1yQ=
+
+Name: res/drawable-ldpi/profile_anonymous_user.jpg
+SHA1-Digest: 3avwVhcW2xF4S5uZ/xKNaKvADxs=
+
+Name: res/drawable-mdpi/btn_camera_shutter_pressed_holo.png
+SHA1-Digest: k/V+ivvIJDd+5xVWF2LMvNovkMo=
+
+Name: res/drawable-xhdpi/action_bar_glyph_done.png
+SHA1-Digest: sAiyHp7C/nF6NAfVwxJxXhdQcmA=
+
+Name: res/drawable-hdpi/camera_edit_filter_kelvin_default.png
+SHA1-Digest: JqDk87BY+P5ekPKfLT5gs3C9sHM=
+
+Name: res/drawable-mdpi/input_top_default.9.png
+SHA1-Digest: KzAIEFOYOJn7C/FwA6GjJO3dzdQ=
+
+Name: res/drawable-xhdpi/action_bar_dark_right_button_enabled.9.png
+SHA1-Digest: zSJxuUg6gcF3CeA2G53hh78Q3t8=
+
+Name: res/drawable-xhdpi/signup_glyph_avatar.png
+SHA1-Digest: kEPSR3kXoeO7zO80s7cMd58QTD4=
+
+Name: res/drawable-xhdpi/action_bar_branding.png
+SHA1-Digest: YFT10gZ42P9vw24tful7zT6pdk4=
+
+Name: res/drawable-xhdpi/button_large_blue.9.png
+SHA1-Digest: tvKS8ozLgafeX9VtBfwD9fY2COU=
+
+Name: res/drawable-hdpi/action_bar_glyph_rotate.png
+SHA1-Digest: urhJAbbuxH+HCE6ZdkU65Bjl+Bk=
+
+Name: assets/FreigSanBolSC.ttf
+SHA1-Digest: HGX/D2PstuxXHW2m7rLozX9jRhw=
+
+Name: assets/static_images/8.png
+SHA1-Digest: baA5z+F601aD8Hvmeme4VNUVOog=
+
+Name: res/drawable-xhdpi/close.png
+SHA1-Digest: 0IaTuYpHdwNgyn8PrCfM4P1LSUM=
+
+Name: res/drawable-hdpi/camera_edit_filter_lofi_default.png
+SHA1-Digest: 69YnUuPt4w2WUjEg1GXj0V/wBpg=
+
+Name: res/drawable-mdpi/ic_focus_failed.9.png
+SHA1-Digest: eksGrOFal//KDkUzFl8m5LZwBls=
+
+Name: res/drawable/tab_bar_button_camera_right.xml
+SHA1-Digest: XkDaJW5AOQKmMqSoFT60jil9WvU=
+
+Name: res/drawable-hdpi/camera_edit_filter_normal_default.png
+SHA1-Digest: hUjsMb5HvZh+jetm/Orxpx4z2D0=
+
+Name: res/drawable-mdpi/action_bar_glyph_rotate.png
+SHA1-Digest: vT0btSst/GFMbr+JfVWTYtHuw/0=
+
+Name: res/drawable-xhdpi/notification_icon.png
+SHA1-Digest: 8vm9ivzUjw6NeIbjIldJ95isx6g=
+
+Name: res/drawable-mdpi/location_poweredby_background_repeat_horizonta
+ l.png
+SHA1-Digest: x1XJIahM0KjmQe5a070BIXj8fLY=
+
+Name: res/drawable-xhdpi/row_powered_by_foursquare.png
+SHA1-Digest: H69FA3wLD8wYsxeKy8zM0Oho0Q0=
+
+Name: assets/filters/amaro/map.png
+SHA1-Digest: ROTyWavnxMWtqk8FiLMgTaj+rnw=
+
+Name: res/layout/activity_nearby_venues.xml
+SHA1-Digest: j7mnPBptW7Ukn+uYp0HvuwisNLA=
+
+Name: res/drawable-hdpi/action_bar_right.png
+SHA1-Digest: nxmrVXjSxWi6W2wfOUieeFGAxwg=
+
+Name: res/drawable-hdpi/firstlaunch_branding.png
+SHA1-Digest: Bm5QW0NOIn7P0LPIu9RbhFXIKqE=
+
+Name: res/drawable/checkbox.xml
+SHA1-Digest: nB5wL4uLR/KI962CK+AeG5kGgcA=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_comment_default_p
+ ressed.png
+SHA1-Digest: +1tS/utOnoxKCo7+0a0ifmMAcC4=
+
+Name: res/drawable-xhdpi/camera_edit_filter_nashville_default.png
+SHA1-Digest: bPakuJZ0CUlSJvIKT53e0GHFnvM=
+
+Name: res/drawable-hdpi/camera_edit_filter_kelvin_selected.png
+SHA1-Digest: whQDXi8TmcYi9zEazRAeF1UXRo8=
+
+Name: res/drawable-mdpi/camera_edit_filter_normal_selected.png
+SHA1-Digest: nqSNqdY3Qc29UgS02H2XVYU7xyU=
+
+Name: res/drawable-xhdpi/notification_toast_likes.png
+SHA1-Digest: g1KWyUcgPqWr2fnViC8/oKBBN+M=
+
+Name: res/drawable-hdpi/camera_edit_filter_amaro_selected.png
+SHA1-Digest: 97smd4NNFZdmLMpSO/sMB7XmBFM=
+
+Name: assets/filters/valencia/map.png
+SHA1-Digest: TFvFOubw+7PnlSSuaM+ijaVF6cM=
+
+Name: res/drawable-mdpi/camera_edit_filter_hudson_default.png
+SHA1-Digest: BXmKzyGNKvc0YObCRPEUjZwDf6E=
+
+Name: res/drawable-mdpi/action_bar_right_button_enabled.9.png
+SHA1-Digest: KNk2HB6hzyi2rWpPM+83BmyLfIU=
+
+Name: res/drawable/button_small_green_bg.xml
+SHA1-Digest: Rm/7nN8qwcKvW+YAaKyfjPu5BWQ=
+
+Name: res/drawable-mdpi/button_large_gray.9.png
+SHA1-Digest: S09FgnuS7rgX5oU9aHdyhV96Ffg=
+
+Name: assets/filters/lo_fi/vignette_map.png
+SHA1-Digest: XGnIjTdylY+ImAU5kQws2dF6ZrU=
+
+Name: res/drawable-mdpi/input_middle_pressed.9.png
+SHA1-Digest: Lqj7cYByof8FVW4dFF5Y1ixiIPg=
+
+Name: res/drawable/camera_crop_button_accept.xml
+SHA1-Digest: mUpF3yc9/I5bQ8ZN/XYh0cqPPxY=
+
+Name: res/layout/action_bar_comment.xml
+SHA1-Digest: xyCg/36uQEpk4JFr4vh9AUd6MIQ=
+
+Name: res/drawable-mdpi/camera_edit_filter_hefe_selected.png
+SHA1-Digest: dZwkryun8RumKuJ752XMVqvcEXI=
+
+Name: assets/filters/brannan/blowout_map.png
+SHA1-Digest: Hoj4kuObNhVTK2JDF1qiqcctkR0=
+
+Name: assets/static_images/24.png
+SHA1-Digest: nwOISrfS8etLRuaoa/XIG3Ua/Kg=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: Vj/qhxk8ic8FE0/kT6E3vgRJ4mE=
+
+Name: res/drawable-mdpi/tab_bar_button_bg_tile_horizontal_enabled.png
+SHA1-Digest: +e6fsQfx7mzys1EY6tVt62DO/cU=
+
+Name: res/drawable-mdpi/filter_icon_hefe.png
+SHA1-Digest: VOSVPB//ANq2Dsa5FC0yny0jeSA=
+
+Name: res/drawable-hdpi/input_bottom_pressed.9.png
+SHA1-Digest: Fuo9SvUuRGxHTc0LtDhMIHOeeus=
+
+Name: res/layout/row_gridview_tight.xml
+SHA1-Digest: +ijxv1mJiz2iwdmgkJRcAS2D0LM=
+
+Name: res/drawable-hdpi/action_bar_glyph_frame_on.png
+SHA1-Digest: oqycxqCjHdE4zjLrZf4zjCrVeds=
+
+Name: res/drawable-xhdpi/profile_header_scoreboard_bg_tile_horizontal.
+ png
+SHA1-Digest: E4amEJb+krtE5vkIPLfDAc46vGQ=
+
+Name: res/drawable/button_cancel_x_bg.xml
+SHA1-Digest: LavgoGg4COeLjI27wvkwebUNG0U=
+
+Name: res/drawable-xhdpi/camera_edit_tiltshift_background.png
+SHA1-Digest: a/1JgStMtGfwMISoIeZLK/AJfRc=
+
+Name: res/drawable-xhdpi/action_bar_glyph_flash_off.png
+SHA1-Digest: HwAw+jtCAVM8nyvsYjRD4XqbcNM=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_left_enabled.png
+SHA1-Digest: l+sif96frDKMN4QSrmfnLJ7k0Wg=
+
+Name: res/drawable-xhdpi/input_standalone.xml
+SHA1-Digest: IHXk0URS3xzgz2/BORpMdRSmGS8=
+
+Name: res/drawable-xhdpi/camera_edit_filter_sierra_default.png
+SHA1-Digest: mFV8GE7NKCHKkE9nZkdqXSlLjhA=
+
+Name: res/drawable-hdpi/button_small_blue.9.png
+SHA1-Digest: k9AogE/Dvyb0jvGIGHFTdECEtK4=
+
+Name: res/drawable-xhdpi/button_small_blue_pressed.9.png
+SHA1-Digest: Hp38I+D+PJ+7Mwxpx1F7MkZD9ss=
+
+Name: assets/static_images/12.png
+SHA1-Digest: bNVoqaeQVxTWuB+7nwlXaDWJEks=
+
+Name: res/drawable-mdpi/list_checkbox_unchecked_default.png
+SHA1-Digest: sh7ieHovPkvxKjX27ymddlSfdqg=
+
+Name: res/drawable-mdpi/camera_crop_button_accept_default.9.png
+SHA1-Digest: 85lyl1sAaLtjeW/XPsfbmd9FkgY=
+
+Name: res/drawable-mdpi/camera_edit_filter_brannan_selected.png
+SHA1-Digest: FPeE1iKE4mezi8LOm/SQsCuIlvw=
+
+Name: res/drawable/button_refresh_bg.xml
+SHA1-Digest: mWz/Bl2q06PgTxL4dNx1W+wisK8=
+
+Name: res/drawable/shape_tile_border.xml
+SHA1-Digest: l8DIjZBFaTGwQQivz6iODuM55Uw=
+
+Name: res/drawable-mdpi/tab_bar_glyph_news.png
+SHA1-Digest: RiMq20e4r40Zcwb45zbVxNvV5kU=
+
+Name: res/drawable-xhdpi/list_tappable.png
+SHA1-Digest: j1jFrTWNvwFxnbDCoTfqTVEBRmU=
+
+Name: res/drawable-hdpi/filter_icon_hudson.png
+SHA1-Digest: iWpC5zbcqNRaKDqbGNsQo4rbh5I=
+
+Name: res/drawable-xhdpi/action_bar_glyph_next_default.png
+SHA1-Digest: BpWV4z6p0VX1jPw1CO+UhP6ynRY=
+
+Name: res/drawable-mdpi/action_bar_branding.png
+SHA1-Digest: 7EXdjerWF0Ni8LPEI2lQv+T5X68=
+
+Name: res/drawable-xhdpi/camera_edit_filter_xpro_selected.png
+SHA1-Digest: vT62CdMU8A2zrY/PGGjaIwuLp+Y=
+
+Name: res/layout/row_user.xml
+SHA1-Digest: i/c8yzAjSOceryKsN3ykeidU1mQ=
+
+Name: res/drawable-mdpi/camera_edit_filter_sutro_default.png
+SHA1-Digest: g7CvuyWs3omrgmS4uv4oufbkhnM=
+
+Name: res/drawable-ldpi-v11/notification_icon.png
+SHA1-Digest: kb2dMC2uy730ab5MNKfVHv5Q+SE=
+
+Name: res/drawable-hdpi/action_bar_glyph_edit.png
+SHA1-Digest: UqpOLEKatlDjW/uAJYA/6iQ862g=
+
+Name: res/raw/camera_focus.ogg
+SHA1-Digest: gC3Q+2mzdlksAfgGO57Qsr1h39c=
+
+Name: res/drawable-hdpi/button_large_blue_pressed.9.png
+SHA1-Digest: vEBMfa+AwObY73fdkfw3IVb8Rwo=
+
+Name: res/drawable-hdpi/action_bar_glyph_back.png
+SHA1-Digest: gEVQLHrbaAiWtSOuFZlVamtWsHk=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal7.p
+ ng
+SHA1-Digest: HzgBvuZvATzkUos2C4nmXzEA0cY=
+
+Name: res/drawable-hdpi/stream_photo_activity_glyph_app.png
+SHA1-Digest: mKUxUzwdn3I4P0XO3R19PTTgtRc=
+
+Name: res/drawable-ldpi/icon.png
+SHA1-Digest: PlrhZSGEC0FOPtDUZUxvFacUclE=
+
+Name: res/layout/fragment_popular.xml
+SHA1-Digest: g97dPwK8AIj8PQa+2IrSbOe3JZo=
+
+Name: res/drawable-hdpi/tab_bar_glyph_camera.png
+SHA1-Digest: Zdt+phsp0FzQAUKfZNd/yZU0Ojs=
+
+Name: res/layout/row_hashtag_feed_header.xml
+SHA1-Digest: njo6fXj1btBYsKqssD6YRbMTLag=
+
+Name: res/drawable-hdpi/action_bar_left_button_enabled.9.png
+SHA1-Digest: KwQbPiOySeH/IqgAjJBDcJJrjWo=
+
+Name: res/drawable-mdpi/camera_shoot_buttonbar_bg_repeat_horizontal.pn
+ g
+SHA1-Digest: 7Lr9xaTot+oGV8QVc1yeyTdemmw=
+
+Name: res/drawable-hdpi/action_bar_glyph_refresh_spinner_dark.png
+SHA1-Digest: gHdpY/kheTIAzmeNm/y/sHqD1AA=
+
+Name: res/drawable-mdpi/textfield_search_default_holo_light.9.png
+SHA1-Digest: Kr6ws1po8jgIXHRlWJhgXZIhPQ0=
+
+Name: res/drawable-hdpi/action_bar_dark_left.png
+SHA1-Digest: ZndCfSz+Lymbqr+e+TI0adqMJtA=
+
+Name: res/drawable-mdpi/action_bar_dark_right_green_button_enabled.9.p
+ ng
+SHA1-Digest: V11BBN0MJGD9xBoMhLXtZqulRTQ=
+
+Name: res/drawable-hdpi/filter_icon_toaster.png
+SHA1-Digest: KEFnwBXmBMXjuR8KzoPxkjIEYpw=
+
+Name: res/drawable-mdpi/profile_header_scoreboard_right.png
+SHA1-Digest: G3RQ9DAeLC5icnFjy7P5bi6MrUk=
+
+Name: assets/static_images/11.png
+SHA1-Digest: rm6NYLVamzXHLuPhHJ+gIwlktWo=
+
+Name: res/drawable-mdpi/camera_edit_filter_sierra_default.png
+SHA1-Digest: DvKxZawgA8W8iwy+iIcECL9NuuE=
+
+Name: res/layout/appirater.xml
+SHA1-Digest: fbI5pL1Yh5tfK2ny/g3c6FFT878=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_left_enabled_pressed.png
+SHA1-Digest: Pv7fPgVwo9/92ixYU3ZCfiCYFi0=
+
+Name: res/drawable-xhdpi/camera_crop_button_cancel_default_pressed.9.p
+ ng
+SHA1-Digest: GzvnR1Gv7pbBSz34lRo3SBCXYNc=
+
+Name: res/drawable-hdpi/tab_bar_glyph_news.png
+SHA1-Digest: 447NapbfJlxEHijtl+k/1k/5n5o=
+
+Name: res/drawable-xhdpi/action_bar_glyph_done_default_pressed.png
+SHA1-Digest: ma8ER+BchQL74+HNLEonrTssLxE=
+
+Name: res/drawable-hdpi/camera_edit_filter_inkwell_default.png
+SHA1-Digest: dtxScZe0/UXKALH9fyynNzT1UAY=
+
+Name: res/drawable-xhdpi/input_bottom_default.9.png
+SHA1-Digest: U78TH5+GwpegLRFDz1OFDGMnIiI=
+
+Name: res/drawable-hdpi/camera_edit_filter_hefe_selected.png
+SHA1-Digest: yEIp7pxWCRjyp4zie5jldBwG2aE=
+
+Name: res/drawable-xhdpi/list_checkbox_checked_default.png
+SHA1-Digest: Ke2Pz813kpAVmZ/dC/GUSpxSjQ4=
+
+Name: res/drawable-xhdpi/camera_edit_filter_brannan_selected.png
+SHA1-Digest: vWcVzZj3r2q/UC5O8twZ+noqQnk=
+
+Name: res/drawable-hdpi/stream_photo_activity_glyph_likes.png
+SHA1-Digest: SLMVkCNO0fh2nvUj42GfFa0dqd4=
+
+Name: assets/filters/shared/vignette_map.png
+SHA1-Digest: 5sm3kApyLfVl5GTJGR+HyJ8Lwes=
+
+Name: res/drawable/action_bar_right_button.xml
+SHA1-Digest: ScS4K5YqY3ZAZ3r/QowI5vDYWVM=
+
+Name: res/drawable-hdpi/tab_bar_button_left_enabled_pressed.png
+SHA1-Digest: 7+SFnrAzydQidh0jspQrqlwz6J8=
+
+Name: res/drawable-hdpi/comment_submit_pressed_background.9.png
+SHA1-Digest: HgAgZd04Hrr65MYosws8pvoXRaU=
+
+Name: res/drawable-hdpi/camera_edit_filter_valencia_selected.png
+SHA1-Digest: koRSZFMdbeI68ZHCLTN/Lp4sC+U=
+
+Name: res/drawable-mdpi/camera_edit_filter_sutro_selected.png
+SHA1-Digest: IHGMczTNNwOv1ovOtRNlidM/b+I=
+
+Name: res/layout/action_bar_suggested_users_signup_flow.xml
+SHA1-Digest: 30UoL14aL6Ui5KEYxYUBnV9zd3o=
+
+Name: res/drawable-xhdpi/profile_anonymous_user.jpg
+SHA1-Digest: QavDXU3jSnWZzQwTSAhpzlvK6kM=
+
+Name: res/drawable-xhdpi/camera_edit_filter_sutro_selected.png
+SHA1-Digest: hI1Yg8B7zbjqUDnktuhqj1+tvbw=
+
+Name: res/drawable-xhdpi/camera_edit_filter_earlybird_default.png
+SHA1-Digest: Gti+8jRz7i41cVND0WqSDuZ4Tz8=
+
+Name: res/drawable-mdpi/comment_input_background.9.png
+SHA1-Digest: 8E65EfA1ht9bAEagYnyIbNCbZ74=
+
+Name: res/drawable-hdpi/filter_icon_inkwell.png
+SHA1-Digest: qQ9HpAyoufm2eO3TRNMHwemfBXs=
+
+Name: res/layout/foursquare_auth.xml
+SHA1-Digest: vFbgOlxOsjjwqQ8uwgOaErSrdx8=
+
+Name: res/drawable-mdpi/action_bar_left_button_enabled_pressed.9.png
+SHA1-Digest: X7K44WAvMC0janh6pJumXYY4iqE=
+
+Name: res/drawable-xhdpi/ic_focus_focused.9.png
+SHA1-Digest: L2gOWKJ2zrfs+nQT3UPh+dSN3eQ=
+
+Name: res/layout/row_friend_request_header.xml
+SHA1-Digest: HKDLrqLOr0OxZ2XAB6RzGSBKkeg=
+
+Name: res/drawable-mdpi/camera_crop_height.png
+SHA1-Digest: uiQEJaCQMQoiHiX0clwDNbqxuFs=
+
+Name: res/drawable-xhdpi/action_bar_glyph_done_default.png
+SHA1-Digest: ukZskK3HgXtvlzxWJA4aiWhICcs=
+
+Name: res/drawable-mdpi/location_glyph_add_spot.png
+SHA1-Digest: WiKebW7rICILNqimpXVNu1eb1IY=
+
+Name: res/drawable-xhdpi/doubletap_heart.png
+SHA1-Digest: 1G9M1hkDNalql4xaxEmibXUhMZY=
+
+Name: res/anim/fragment_slide_right_enter.xml
+SHA1-Digest: /xOMBZBqQ3zv8MmlbopxGZPSmJk=
+
+Name: res/drawable-mdpi/textfield_search_selected_holo_dark.9.png
+SHA1-Digest: nasLrevwBngX4iufU4BT1B1goS0=
+
+Name: res/drawable-xhdpi/action_bar_glyph_flash_on.png
+SHA1-Digest: n9JOeg1cEI2IMi1301T4fYKWTdg=
+
+Name: res/drawable-xhdpi/icon.png
+SHA1-Digest: k71W/WSJJG5A6yp8mVmPANIDIcI=
+
+Name: res/drawable-xhdpi/button_small_red.9.png
+SHA1-Digest: 198E0VYIzsND6sb3YikHixA/cH0=
+
+Name: res/drawable-hdpi/row_powered_by_foursquare.png
+SHA1-Digest: TGOxDxqL+gaDIKdFDI2lhfCrgWg=
+
+Name: res/drawable-hdpi/action_bar_glyph_cancel.png
+SHA1-Digest: +xfI7oOAlwBAqgA+Li/jR9wz+zY=
+
+Name: res/drawable-xhdpi/action_bar_glyph_tiltshift_default.png
+SHA1-Digest: ubzInAHCOoOQRGguoTwMgDeWVKc=
+
+Name: res/drawable-mdpi/location_glyph_search.png
+SHA1-Digest: cpeWIxRXAmvsewfMTXBZsG8s/R4=
+
+Name: res/drawable-xhdpi/camera_edit_filter_hefe_selected.png
+SHA1-Digest: 07e49bSmvt4Bllebqoxhu8GWDNk=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_bg_tile_horizontal_enabl
+ ed.png
+SHA1-Digest: cBzxuCZ1FqapKiul1LuLOQRt0ws=
+
+Name: res/drawable-xhdpi/action_bar_bg_tile_horizontal.png
+SHA1-Digest: iPFlTGI8+F1U6mhgzfKcWizjgIk=
+
+Name: res/drawable-xhdpi/tab_bar_button_left_enabled_pressed.png
+SHA1-Digest: KNoSb9ADouL7+z8J+JkaVLnHbtY=
+
+Name: res/drawable-xhdpi/action_bar_glyph_lux_on.png
+SHA1-Digest: 5NEZCDCoQ1dK5B6CaIjS9trvxgo=
+
+Name: res/drawable-mdpi/action_bar_dark_right_button_enabled_pressed.9
+ .png
+SHA1-Digest: T9VkvQUUuaBepA4hpkR9fQP4wg0=
+
+Name: res/drawable-xhdpi/button_large_gray.9.png
+SHA1-Digest: Kpf2o18dfapQQYajaGt2GLADFM4=
+
+Name: res/drawable-mdpi/action_bar_glyph_refresh_spinner.png
+SHA1-Digest: ZKmAY3mkNn3nabXlDZi+/kvXGBw=
+
+Name: res/drawable-mdpi/action_bar_right_button_enabled_pressed.9.png
+SHA1-Digest: u3pRIa4tWPFn0alm9D5OsDRIQG8=
+
+Name: res/layout/row_image.xml
+SHA1-Digest: /s7LACZDZ8PjSt/r8ij7Xkdtkg8=
+
+Name: res/drawable-hdpi/filter_icon_rise.png
+SHA1-Digest: fRevbYLsmxiWswo6ivomUx1h93w=
+
+Name: res/layout/camera_focus_indicator.xml
+SHA1-Digest: YG1ymdOtqH8AqJnEWAdSF6tTdFc=
+
+Name: res/drawable-hdpi/action_bar_glyph_refresh.png
+SHA1-Digest: Almc6Z8ojmNpgaqcajtEChM8KKo=
+
+Name: res/drawable-hdpi/action_bar_glyph_done_default_pressed.png
+SHA1-Digest: XXLo58KJPXXh6BHHa/4cuKo/Fy0=
+
+Name: res/drawable-mdpi/ic_focus_focused.9.png
+SHA1-Digest: BlCsuX7dUYRPT+/a7tTZJLbw4P8=
+
+Name: assets/filters/hefe/metal.pkm
+SHA1-Digest: le5z3fdSAJ9xnUmI8O2xgEhqixY=
+
+Name: res/drawable-xhdpi/upload_progress_background_repeat_horizontal.
+ png
+SHA1-Digest: wJenmzZzwoxNuJm7eG4goS3sG94=
+
+Name: res/drawable-hdpi/button_large_gray_pressed.9.png
+SHA1-Digest: 8IIQm1wOeYk7w8vbRoC0dXE4m+M=
+
+Name: assets/static_images/10.png
+SHA1-Digest: k95AUwyMAdPLN7pywKJ5aqkcyuk=
+
+Name: assets/filters/earlybird/overlay_map.png
+SHA1-Digest: 5UfOCcovRH1MiBPCkzd4oQThKjg=
+
+Name: res/drawable-hdpi/dialog_background.9.png
+SHA1-Digest: g2Zoc7vywBZHkC64UK0gSVeuIuw=
+
+Name: res/drawable/action_bar_dark_left_button.xml
+SHA1-Digest: lP6QRR8aKJKmxUUT/j5boneDHEA=
+
+Name: res/drawable-mdpi/camera_edit_filter_xpro_default.png
+SHA1-Digest: UlBge5rE5XvVuqapswjXI3t8l80=
+
+Name: res/drawable-xhdpi/camera_edit_filter_amaro_default.png
+SHA1-Digest: 8a94UV52XW+YlJyztTD9PW/h/nc=
+
+Name: res/drawable-mdpi/camera_edit_filter_earlybird_default.png
+SHA1-Digest: D8qSsmqn4e3kW8BTf3yPGFlgV7U=
+
+Name: res/drawable-ldpi-v8/notification_icon.png
+SHA1-Digest: akLSPMLa6ufcapU2XdTg+re/7Wk=
+
+Name: res/drawable-hdpi/camera_edit_filter_amaro_default.png
+SHA1-Digest: +Mf4Cwys5XxmYYnKzSmL1PeI7oc=
+
+Name: res/drawable-hdpi/stream_photo_actions_bg_tile_horizontal.png
+SHA1-Digest: TS2jhiQ2gkQ/hFgjcuZ9bHXrB70=
+
+Name: res/layout/metadata.xml
+SHA1-Digest: DxlpKtCvbzAda9eDmec66QEi10s=
+
+Name: res/layout/row_search_header.xml
+SHA1-Digest: w6HD2MzHLcnP8hfCAmW3g1sH7k0=
+
+Name: res/drawable-mdpi/camera_edit_filter_hefe_default.png
+SHA1-Digest: IwnzislWyn5UhET0c/dbhf7fxvs=
+
+Name: res/drawable-hdpi/ic_focus_focused.9.png
+SHA1-Digest: NOEUNByyOe30JuPIATQtyS7IHlQ=
+
+Name: res/drawable-xhdpi/notification_toast_relationships.png
+SHA1-Digest: WUJ+G7UpjzQS6yXeDfZyAnbx69A=
+
+Name: res/drawable-hdpi/tab_bar_button_right_enabled.png
+SHA1-Digest: PN44eR8Ld4G7yWd3nFY7gX1cvRo=
+
+Name: res/drawable-hdpi/camera_edit_filter_brannan_default.png
+SHA1-Digest: PrE4agxBhcQJbqGBMUW8oTYDODg=
+
+Name: res/drawable-hdpi/doubletap_heart.png
+SHA1-Digest: wSj9JZcMjN3n3FsKmt0w1OLVxJw=
+
+Name: assets/filters/toaster/map.png
+SHA1-Digest: hgLCWoIF9HNzJ4JJD8ksKCF21l4=
+
+Name: res/drawable-xhdpi/tab_bar_divider.png
+SHA1-Digest: x6afqp9hB5u7ZC51tEtP9DL8/eE=
+
+Name: res/drawable-hdpi/camera_edit_filter_1977_default.png
+SHA1-Digest: zYCMjHhAYISg/KpX6dTfM/XgbtU=
+
+Name: res/drawable-hdpi/filter_icon_valencia.png
+SHA1-Digest: 6/hkRnGfzYMb3XhipwQKPm7Flw4=
+
+Name: res/drawable-hdpi/list_checkbox_unchecked_default.png
+SHA1-Digest: KtO2L0oFWAqLMWCtvifHxJpEKrk=
+
+Name: res/drawable-mdpi/action_bar_right.png
+SHA1-Digest: 9/+C7PeBqB2ZnOPIGIoLKtO5CAs=
+
+Name: res/drawable-xhdpi/button_small_green_pressed.9.png
+SHA1-Digest: 4l4zOjW8UJoqeXVeILv6nKAZOOw=
+
+Name: res/drawable-mdpi/action_bar_glyph_more.png
+SHA1-Digest: 9BBD8ODE+FCjVY2a2nZApx0cyNc=
+
+Name: res/drawable-xhdpi/location_poweredby_background_repeat_horizont
+ al.png
+SHA1-Digest: 0ONtZtl3NWuB4g6DVq1ENOcHl5Y=
+
+Name: res/drawable-hdpi/comment_submit_default_background.9.png
+SHA1-Digest: o3NMFfkUDddHBis7p2cCl/e2Kqg=
+
+Name: res/drawable-hdpi/action_bar_left_button_enabled_pressed.9.png
+SHA1-Digest: +hnOiS+IXv7mWE9hS80jUx9OhEg=
+
+Name: assets/filters/lo_fi/map.png
+SHA1-Digest: 9B9oNreq+jxL3npBk1an7QnOciA=
+
+Name: res/layout/activity_capture.xml
+SHA1-Digest: bP5ySk0X9OLXM/Sk1+fx8fEUu2s=
+
+Name: res/drawable-hdpi/action_bar_dark_bg_tile_horizontal.png
+SHA1-Digest: c/T3JuVz/LgNog3rUnYEFJKn4Pk=
+
+Name: res/drawable-xhdpi/tab_bar_glyph_camera.png
+SHA1-Digest: aIcBCRMABowsbgGNxAqXehpFXQ0=
+
+Name: assets/filters/brannan/map.png
+SHA1-Digest: tSXk7oeJmPLWUaEO5KX1UPo7/yY=
+
+Name: res/drawable-hdpi/stream_photo_header_glyph_timestamp.png
+SHA1-Digest: 4/xZqPEi7A7ODZsa3TnaxsfXvWY=
+
+Name: res/drawable-xhdpi/camera_edit_filter_toaster_selected.png
+SHA1-Digest: +de2zg89TD7rw1oUSSnWjIXOvF8=
+
+Name: res/anim/doubletap_heart.xml
+SHA1-Digest: /780ixzMRIUGOhmiIBMlOBO7Hpc=
+
+Name: res/drawable-hdpi/action_bar_glyph_tiltshift_bar.png
+SHA1-Digest: c6qH9ju2CVjAuQaJP46DoQn0l0Y=
+
+Name: res/drawable-mdpi/stream_photo_actions_bg_tile_horizontal.png
+SHA1-Digest: k5n+hV+TxdZaxnq08N5KRWonLu8=
+
+Name: res/drawable-mdpi/button_small_blue_pressed.9.png
+SHA1-Digest: 7qQNh+OvO1oKp8748lWvDbhtqIk=
+
+Name: res/drawable-mdpi/camera_edit_tiltshift_glyph_bar.png
+SHA1-Digest: Sqeu80xFAzdbdWxN/tLMrn9BaCU=
+
+Name: res/layout/row_add_venue.xml
+SHA1-Digest: rp5szh90unPfbUTqsveRfh4PZKA=
+
+Name: res/drawable-xhdpi/stream_photo_header_glyph_location_undefined.
+ png
+SHA1-Digest: aalRjsQjqv8tkWJZoQ9MuPBQfwI=
+
+Name: res/drawable-hdpi/textfield_search_default_holo_light.9.png
+SHA1-Digest: RQ1u0qcbQA7OtqKzXyoz2n2WHz4=
+
+Name: assets/filters/sierra/border.png
+SHA1-Digest: X1Ne3fXC7IUU907cWARq3IZMaDw=
+
+Name: res/drawable-hdpi/camera_bg_tile.png
+SHA1-Digest: S542MUgSrr+FDHvV4faV/ZVyAxA=
+
+Name: res/drawable-hdpi/camera_edit_filter_hefe_default.png
+SHA1-Digest: NASaVAHI1d/55466sw1qyC3Dfxc=
+
+Name: res/drawable-xhdpi/button_small_green.9.png
+SHA1-Digest: 2tFlAxdWy72vdQIzsXUN0+NnuIs=
+
+Name: res/drawable-hdpi/comment_bg_tile_horizontal.png
+SHA1-Digest: WN9HLAud63dq5v4zkhZGP3oKZXw=
+
+Name: res/drawable-xhdpi/action_bar_glyph_tiltshift.png
+SHA1-Digest: 70zRYheT3MxpdwWsYl4K8MA3ipg=
+
+Name: res/drawable-ldpi/close.png
+SHA1-Digest: lg0izCnB1flsd2QqLisbxkcuGyU=
+
+Name: res/drawable-mdpi/ic_action_overflow.png
+SHA1-Digest: HW5WBHfRoXIj0RsaCPmaQmI9cgA=
+
+Name: res/drawable-hdpi/action_bar_glyph_frame_off.png
+SHA1-Digest: ziIGSQC1oI/RNujWjEY54hGujr0=
+
+Name: res/layout/activity_main.xml
+SHA1-Digest: I61as9cFC7vFvvAG7O+NqDDIizo=
+
+Name: res/drawable-mdpi/filter_icon_lord_kelvin.png
+SHA1-Digest: 1V/nzM/1ypJYqzvusVlEU8ku3Mk=
+
+Name: res/drawable-xhdpi/stream_photo_actions_button_more_default.png
+SHA1-Digest: Q3WoFZ7grBrmU74ctkBSEdYvYNg=
+
+Name: res/drawable-hdpi/action_bar_glyph_tiltshift_circle.png
+SHA1-Digest: kfIo8XK7futmZTwfleV7a7d1rJg=
+
+Name: res/drawable-xhdpi/action_bar_glyph_back.png
+SHA1-Digest: fOBbnR30DBMQ3Co88w70bl2/XuM=
+
+Name: res/drawable-xhdpi/action_bar_glyph_cancel.png
+SHA1-Digest: +FmpDAMzzL7D3donyiiRjpNKDiQ=
+
+Name: res/drawable/follow_button_shadow_color.xml
+SHA1-Digest: jRLcgpwBX93PA207qDFU5L5d7kM=
+
+Name: res/drawable-mdpi/something.9.png
+SHA1-Digest: zUwYi779dXGsa0BsOnuzwCxRQRw=
+
+Name: res/anim/decelerate_cubic.xml
+SHA1-Digest: fQa9/yALDdJbfZ6GvAbcOF31aLs=
+
+Name: res/drawable-mdpi/camera_shoot_glyph_browse.png
+SHA1-Digest: vk4WamgD2RvmiapSiKqM/Z7L3sc=
+
+Name: res/drawable-xhdpi/hud_spinner.png
+SHA1-Digest: dKzI5B84cfHeIZGi2NTQRwddzKk=
+
+Name: res/drawable-mdpi/camera_edit_filter_amaro_default.png
+SHA1-Digest: x/hgo8mEi2mDow120o35pPF8G+Q=
+
+Name: res/drawable-xhdpi/stream_photo_actions_button_more_default_pres
+ sed.png
+SHA1-Digest: H7TXJaN1qrMwV6RISmAOa9mMgPY=
+
+Name: res/drawable-hdpi/camera_edit_tiltshift_glyph_reset.png
+SHA1-Digest: 3x6OiwZ7kRgHBS/XhvKIAfRuuKY=
+
+Name: res/drawable-mdpi/camera_crop_button_cancel_default.9.png
+SHA1-Digest: vda7TOPtK04BsrbindZDEKzC20U=
+
+Name: res/drawable-hdpi/action_bar_dark_right_green_button_enabled.9.p
+ ng
+SHA1-Digest: rdpUzxwBvQleqkbtPhHTCHFvoKU=
+
+Name: res/drawable-mdpi/profile_header_scoreboard_bg_tile_horizontal.p
+ ng
+SHA1-Digest: 1TD+TRF62MU8BNxpIcHu1i74dpo=
+
+Name: res/layout/tab_bar_button_feed.xml
+SHA1-Digest: 4DIzj4ksxdChPZng14vbpi8jHp8=
+
+Name: res/drawable-xhdpi/button_small_gray.9.png
+SHA1-Digest: lc/gdtxyqlChxGH3CfktRwWEuU4=
+
+Name: res/drawable-mdpi/button_toggle_default_pressed.9.png
+SHA1-Digest: FXJhoucJ7YtDJZqmzkN5L5E5rTI=
+
+Name: res/drawable-hdpi/action_bar_glyph_next_default.png
+SHA1-Digest: C7jOjksCDSdz7ufDLn2keZIglo4=
+
+Name: assets/static_images/18.png
+SHA1-Digest: 896wvheMNSIYYyLrw2nyEZuA0aE=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_left_enabled_pressed.pn
+ g
+SHA1-Digest: MIkxdJghmR9ZWRufpZYu4yghxJk=
+
+Name: res/drawable-xhdpi/stream_photo_location_disabled.png
+SHA1-Digest: ctf83MnBDlGXKn8ElOE9NWTvVdI=
+
+Name: res/drawable/shape_top_border.xml
+SHA1-Digest: ZVuZ0Om+CBKZvnJ2MfQ8G0Tw8EI=
+
+Name: res/drawable-mdpi/action_bar_left_button_enabled.9.png
+SHA1-Digest: 6J5ydjBQGieWcu9UEqn817e1ens=
+
+Name: res/drawable-mdpi/action_bar_glyph_next_default_pressed.png
+SHA1-Digest: Sgw78fpIOG6tfiRwUB5io7yoJes=
+
+Name: assets/tagwarnings.json
+SHA1-Digest: VJkigRomvldtBoSsUGWMWOZ9jeU=
+
+Name: res/drawable-mdpi/tab_bar_glyph_profile.png
+SHA1-Digest: hHKLu7qdbOJZXFfMAGy5j2QpZWQ=
+
+Name: res/drawable-mdpi/action_bar_glyph_back.png
+SHA1-Digest: 64ymYR5PpBu62h4J/vs9i2jSNrM=
+
+Name: res/drawable-mdpi/camera_edit_filter_inkwell_selected.png
+SHA1-Digest: ln9BS9PVyhyi/93SISBK5zeseAE=
+
+Name: res/drawable-hdpi/action_bar_branding.png
+SHA1-Digest: MvbQwjUE7eU54R43+lfsp6S1ntg=
+
+Name: res/drawable-xhdpi/profile_follow_bg.9.png
+SHA1-Digest: /4N7bLWlC3ViHFgROL2N3dzDIDA=
+
+Name: res/drawable-mdpi/camera_crop_button_accept_default_pressed.9.pn
+ g
+SHA1-Digest: dgoCvQunp6YsO63tfV8WOjmO/v0=
+
+Name: res/drawable-mdpi/action_bar_glyph_cancel.png
+SHA1-Digest: lBanCE6jsm0adD1I59kIatF27pM=
+
+Name: res/layout/fragment_review.xml
+SHA1-Digest: YHrI0z+Nqpc9DfSDq8H4un4luyU=
+
+Name: res/anim/fragment_slide_right_exit.xml
+SHA1-Digest: 10m8q3RIo4G7xQ5fFOxoE5Zr5Xs=
+
+Name: res/anim/dialog_enter.xml
+SHA1-Digest: dScP0sh7C3/YFEi7ex4pMNrqCuA=
+
+Name: res/drawable-xhdpi/action_bar_left_button_enabled.9.png
+SHA1-Digest: 1N2uMM7Bc1gIG1rbH1iiMBCI9cY=
+
+Name: res/drawable-mdpi/action_bar_glyph_tiltshift.png
+SHA1-Digest: cFZSLn2xLLUvovhVG6ap4UyMUL0=
+
+Name: res/layout/row_profile_header.xml
+SHA1-Digest: NT7Y0/jZDVNQW0KE+cKJxQFxjfE=
+
+Name: res/drawable-mdpi/action_bar_glyph_pressed_overlay.png
+SHA1-Digest: UKzBZeXb8ON3OcPfPoe9OKNCWKs=
+
+Name: res/drawable-mdpi/camera_edit_filter_rise_default.png
+SHA1-Digest: pkJR8OwubfPtcb5ct+iIUBd1mtM=
+
+Name: res/drawable-mdpi/input_bottom_default.9.png
+SHA1-Digest: mJMnstcKHn6KNNAbKO95fKXH0R8=
+
+Name: res/layout/row_load_more.xml
+SHA1-Digest: 6l8jJih2liibX43w9Qk2bExZIuo=
+
+Name: res/drawable-mdpi/button_large_gray_pressed.9.png
+SHA1-Digest: RS6U3I9yTsdJsAujV1gQevTx90Y=
+
+Name: res/drawable-mdpi/stream_photo_actions_button_more_default_press
+ ed.png
+SHA1-Digest: ODtEGqSElC3KvsYbMO59fWGdcUQ=
+
+Name: res/drawable-hdpi/filter_icon_earlybird.png
+SHA1-Digest: cmRzMTWG4wCvArCBquHUsdl6ijc=
+
+Name: res/layout/row_version.xml
+SHA1-Digest: K5kwMOmqjkUUPIua3fwaWMBFBgM=
+
+Name: assets/filters/shared/border_black.png
+SHA1-Digest: eZ9z0gXD0+LZRmJBdScwk+mHieM=
+
+Name: res/drawable-hdpi/textfield_search_selected_holo_dark.9.png
+SHA1-Digest: BRJYALGfyJH2mdSL7xJtztWqSSs=
+
+Name: res/drawable-mdpi/action_bar_glyph_search.png
+SHA1-Digest: xXQizt237wnDMJxU1JxBlccvQH4=
+
+Name: res/drawable-hdpi/stream_photo_timestamp.png
+SHA1-Digest: PCIeStgzljKIyVdtiruE5Ld6WG8=
+
+Name: res/drawable-hdpi/upload_progress_background_repeat_horizontal.p
+ ng
+SHA1-Digest: WpCFvTnH1ZL5jU27GH07aRBRhlw=
+
+Name: res/drawable-hdpi/camera_edit_filter_brannan_selected.png
+SHA1-Digest: QDf61kd/qyy81geJQ/+Fk27nNQk=
+
+Name: org/codehaus/jackson/map/VERSION.txt
+SHA1-Digest: yM3Crk4/NAM4e4L8QfsvaFgbDEI=
+
+Name: assets/filters/nashville/map.png
+SHA1-Digest: NQFTcBc0tHOLMgL+oQZJKC0UaKw=
+
+Name: res/drawable-mdpi/camera_edit_tiltshift_glyph_circle.png
+SHA1-Digest: 7+paLSa2pNNoRJNIf6pezJu49U4=
+
+Name: res/drawable-xhdpi/camera_glyph_browse.png
+SHA1-Digest: 5NHgMZNgNkeWmBMVo/S892vzNUM=
+
+Name: res/drawable-xhdpi/camera_edit_filter_background_repeat_horizont
+ al.png
+SHA1-Digest: I9YxKJYQjHB4kR/fDdf/0R+PieM=
+
+Name: res/drawable-mdpi/magnifying_glass.png
+SHA1-Digest: YWnVsGguvpol3eTfN472WBbD6hg=
+
+Name: res/drawable-xhdpi/stream_photo_actions_bg_tile_horizontal.png
+SHA1-Digest: BiRs/8EbWkDVsGIs+UnE5qe1ulg=
+
+Name: res/layout/layout_listview.xml
+SHA1-Digest: KhxARWnlJxp+dA/mCIzBz/EKvfM=
+
+Name: res/drawable/action_bar_bg.xml
+SHA1-Digest: NuFql/wfjnYbCCXd0JOk1cxVtfM=
+
+Name: res/drawable/row_profile_header_bg.xml
+SHA1-Digest: +rfRmhVagrJLRoeMcL7XHXWr9+0=
+
+Name: res/layout/action_bar_metadata.xml
+SHA1-Digest: X90XWLc3IV5l/OgRSCaZRdHSXzk=
+
+Name: res/drawable-mdpi/stream_photo_header_glyph_location.png
+SHA1-Digest: d9ED9pYBeRr3JxzES06AACPTbkk=
+
+Name: res/drawable-mdpi/camera_edit_tiltshift_glyph_reset.png
+SHA1-Digest: O8UCLbJV/KPIa7HuidP8cImxWXE=
+
+Name: res/layout/cropimage.xml
+SHA1-Digest: PfDHwcqFFUIRdmVoaU1Zi9rCYvk=
+
+Name: res/drawable-mdpi/firstlaunch_branding.png
+SHA1-Digest: IPcGGFZrcfEGcX/B2+ZVZQU6v4M=
+
+Name: res/drawable-mdpi/stream_photo_actions_button_more_default.png
+SHA1-Digest: 15vq9HObUWzGflbzFZbGfdlIZMA=
+
+Name: res/drawable-mdpi/filter_icon_inkwell.png
+SHA1-Digest: i8gK3ef+zvnx2inhjaaxvu/f6Gg=
+
+Name: res/drawable-xhdpi/tab_bar_button_bg_tile_horizontal_enabled_pre
+ ssed.png
+SHA1-Digest: NdxTaTSIXYekP3CRHAqwyOAASwM=
+
+Name: res/drawable/tab_bar_button_camera_bg_tile_horizontal.xml
+SHA1-Digest: D3XnkuX+/ufmXZncxqHE+TlhikI=
+
+Name: res/drawable-ldpi/facebook_icon.png
+SHA1-Digest: lPHIYoqZ+2OpY0LPumyDkUdNdoc=
+
+Name: res/drawable/camera_shoot_buttonbar_bg.xml
+SHA1-Digest: lA9+3PIp73srF7+2udwtfPD87Eg=
+
+Name: res/drawable-hdpi/camera_crop_button_cancel_default.9.png
+SHA1-Digest: 7PHwnYKjxuF4l+wkaJkT+zOrLJw=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal5.p
+ ng
+SHA1-Digest: Eq7pJTGZKI/JLqPSeNoWLKCgwr0=
+
+Name: res/drawable-hdpi/upload_progress_progress_repeat_horizontal.png
+SHA1-Digest: hf8l0LyUZod85ce6mffK5uDdId0=
+
+Name: res/layout/fragment_camera_settings.xml
+SHA1-Digest: Vs+C2BvQKm8RpT1+CRPcvIbEpiE=
+
+Name: assets/filters/brannan/luma_map.png
+SHA1-Digest: yozou+OywI7YDXdtqKgCGJ2A0XE=
+
+Name: res/drawable-hdpi/camera_edit_filter_rise_selected.png
+SHA1-Digest: 3Pl5pOgwxNhcmRBUnyDzTLwSOTU=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_like_default_pre
+ ssed.png
+SHA1-Digest: qU3/+VTmgd8tk8VQsJ4RjBCfd/A=
+
+Name: res/drawable-hdpi/action_bar_left.png
+SHA1-Digest: KWgLnw7x0Bfuw5aQ8vPLfpN4V08=
+
+Name: assets/static_images/9.png
+SHA1-Digest: 6KebrCx5htdxwjqiUFBopFWWIuU=
+
+Name: res/drawable-mdpi/tab_bar_button_left_enabled.png
+SHA1-Digest: F7unybz/WvoOYkXkej2MGr2cpb0=
+
+Name: res/drawable-mdpi/camera_crop_button_cancel_default_pressed.9.pn
+ g
+SHA1-Digest: caKiWIByv3ueTKjzofe1BMl1VJM=
+
+Name: res/drawable-hdpi/camera_crop_handle_default_pressed.png
+SHA1-Digest: ypYgNzXw5Mw6jqWxm5ejbStKGng=
+
+Name: res/drawable/progress_horizontal.xml
+SHA1-Digest: 4QvVTguEPQslSAMQKbEtf5FarqI=
+
+Name: res/layout/activity_tumblr_auth.xml
+SHA1-Digest: y2O7Amkp7XaGcndKlNdlaYwS/BA=
+
+Name: res/layout/row_grid_image.xml
+SHA1-Digest: GLWj5WNV0Q11EagodhBw5T7nTkE=
+
+Name: res/drawable-hdpi/button_large_gray.9.png
+SHA1-Digest: 1ZE5AwFIj4k9x0IyBbCtH7H9hDk=
+
+Name: assets/filters/earlybird/map_2d.png
+SHA1-Digest: RgexgfvNai5adyxBl53n136wKMU=
+
+Name: res/drawable-xhdpi/action_bar_right.png
+SHA1-Digest: +YdvPbdTF6lR1YktrAnPZZy4y94=
+
+Name: res/drawable-mdpi/action_bar_glyph_tiltshift_bar.png
+SHA1-Digest: UZdpwEvi76q0OSJtRWjFDGm+hOM=
+
+Name: res/drawable-mdpi/filter_icon_toaster.png
+SHA1-Digest: l2zpXJlikqWMRawpIMoK9k5J5IA=
+
+Name: res/drawable-mdpi/dialog_background.9.png
+SHA1-Digest: CI4900x/jLoo0BaIglKEhndsQRw=
+
+Name: assets/static_images/2.png
+SHA1-Digest: zMQhquhtilFW1O83NhamIzUQ7jo=
+
+Name: res/drawable-hdpi/camera_edit_filter_walden_selected.png
+SHA1-Digest: VWTIAWhknl+Po38GfqUmrndGiq0=
+
+Name: res/drawable-hdpi/ic_action_search.png
+SHA1-Digest: rOWnNxWCWKwkicf+FpYGMg1fX2Y=
+
+Name: res/drawable-xhdpi/action_bar_right_button_enabled_pressed.9.png
+SHA1-Digest: DSr1oKMPaBaQr+UMyK89S9dJzaY=
+
+Name: res/drawable-hdpi/profile_header_scoreboard_right.png
+SHA1-Digest: 76NChUNdDe0BfbaHIN5xAB0U1YU=
+
+Name: res/drawable-hdpi/camera_edit_filter_hudson_selected.png
+SHA1-Digest: Y/ivK2S7qnDc3uRyrpAP8Yl2Wv0=
+
+Name: res/drawable/button_small_gray_bg.xml
+SHA1-Digest: FWmL40sND/G4cBa3z6zY59zRUl8=
+
+Name: res/layout/fragment_review_include_filter_picker.xml
+SHA1-Digest: kwbooslJ2XLD7LhI4+VzilpGHpo=
+
+Name: res/drawable-hdpi/action_bar_dark_left_button_enabled.9.png
+SHA1-Digest: r3V5XKop1VgE4E+UAKbAF0dQAFk=
+
+Name: res/layout/tab_bar_button_camera.xml
+SHA1-Digest: l1NlA753+ESBwqsdUEW2FaqC12o=
+
+Name: res/drawable-xhdpi/stream_photo_header_glyph_timestamp.png
+SHA1-Digest: 9cs0U8FR9kaD/C26qhZFsw395LI=
+
+Name: res/drawable-hdpi/comment_glyph_remove_confirm.png
+SHA1-Digest: m+HnubTj3dOqYAyfwZ5sAsfe57I=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_comment_default.
+ png
+SHA1-Digest: oE/mNF7510t/r5ULAhluffhpB4I=
+
+Name: res/drawable/camera_crop_handle.xml
+SHA1-Digest: 05pr9A0iQRWenIB3eI57+/G/O+8=
+
+Name: res/layout/action_bar_filter_controls.xml
+SHA1-Digest: qJO+nFexua8tvW9Qjp1XgVcZrRk=
+
+Name: res/drawable-xhdpi/button_toggle_default.9.png
+SHA1-Digest: RznrY3r7H1g6wFgN+6CMC98v7KQ=
+
+Name: res/drawable-xhdpi/camera_shoot_glyph_browse.png
+SHA1-Digest: 5NHgMZNgNkeWmBMVo/S892vzNUM=
+
+Name: res/drawable-hdpi/button_large_green.9.png
+SHA1-Digest: 3rgpyPraVx9QG55AJdS4EfobTwo=
+
+Name: res/drawable-xhdpi/camera_edit_filter_kelvin_default.png
+SHA1-Digest: h5/vmreDMAh9AEPvqDmUbsVcPjY=
+
+Name: assets/static_images/4.png
+SHA1-Digest: 0/F9mnhCJO2NUpRimG2fO87ai2U=
+
+Name: res/drawable-xhdpi/tab_bar_button_left_enabled.png
+SHA1-Digest: TJyQkYo3qIV14XSBvXmwBzZ/ZP4=
+
+Name: res/layout/row_feed_photo.xml
+SHA1-Digest: Q6+d4dLDC3mBIqLdMC4v/g7wxTc=
+
+Name: res/drawable/action_bar_left_button.xml
+SHA1-Digest: +e+od7X99xoUYDXu3UR5HB5jfQk=
+
+Name: res/drawable-hdpi/filter_icon_lord_kelvin.png
+SHA1-Digest: 0iiqoc2NWEiT7fT9hhf2VowmrUQ=
+
+Name: res/drawable-xhdpi/action_bar_glyph_refresh_spinner_dark.png
+SHA1-Digest: pFFniR7pIfL5ipTk0xY5r2wyAZ8=
+
+Name: res/layout/fragment_photo_privacy.xml
+SHA1-Digest: 5z1L3qabneJu7beuScnT10ClgXM=
+
+Name: res/drawable-mdpi/tab_bar_button_left_selected.png
+SHA1-Digest: C930XdL9U9EZ9yj71vnASYTTknE=
+
+Name: lib/armeabi-v7a/libjni.so
+SHA1-Digest: +ZetA6QG3k22o7WCJEfZEzNh3n0=
+
+Name: assets/filters/1977/screen_map.png
+SHA1-Digest: hej7wrSwf4hl8ISICidP2+Fh3yM=
+
+Name: res/drawable-hdpi/button_large_blue.9.png
+SHA1-Digest: 9s83cy54KONbFWGXcasbIhyy4jk=
+
+Name: res/drawable-hdpi/input_top_pressed.9.png
+SHA1-Digest: NRMXKIihDURXYXCaijcoIJ3jaT4=
+
+Name: res/drawable-xhdpi/stream_photo_activity_glyph_likes.png
+SHA1-Digest: eCXx6cmm4ZxXyJJhn12RZzBUaJI=
+
+Name: res/drawable-xhdpi/list_checkbox_checked_active.png
+SHA1-Digest: dbXC6sUsL8pmrmqWA0fcCuOf9qM=
+
+Name: res/drawable-hdpi/camera_edit_filter_xpro_selected.png
+SHA1-Digest: hihE7+gNKOPCZP005hRSFZQx3is=
+
+Name: res/drawable-xhdpi/input_top_default.9.png
+SHA1-Digest: 34qqFJO9dMM/00upZu8glMYdy7k=
+
+Name: res/layout/action_bar_signed_out.xml
+SHA1-Digest: fCOQEVTD5t0kV2OUVwiMOQHACCE=
+
+Name: assets/filters/x_pro2/map.png
+SHA1-Digest: 2L22/sGL+bBNJCIajVt8NI971UA=
+
+Name: res/drawable-mdpi/upload_progress_progress_repeat_horizontal.png
+SHA1-Digest: GgdlSLbYwa0XRrA2kRnVghsAJuM=
+
+Name: res/drawable-mdpi/button_small_blue.9.png
+SHA1-Digest: GfGyjG5747i8vmzyl5jozuaWx0M=
+
+Name: res/drawable-mdpi/button_toggle_selected.9.png
+SHA1-Digest: DtWzwOYWb/DqyeXhu7V81t4jStI=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_comment_default.p
+ ng
+SHA1-Digest: tFqS7Qk1bNIlXO9iYZMcz/6mU1E=
+
+Name: res/drawable-xhdpi/comment_glyph_remove.png
+SHA1-Digest: 1StTaFn9wTKqvcK6Y5p5eV+BG8c=
+
+Name: res/layout/row_hashtag.xml
+SHA1-Digest: tadHvpXJQ/XvkBbdskyKzYy+E7I=
+
+Name: assets/filters/earlybird/border.png
+SHA1-Digest: JUtx5p5vGjqvb4RwW/MFUpZ3v5Y=
+
+Name: res/drawable-hdpi/filter_icon_walden.png
+SHA1-Digest: ML+1nEBmQgAKqnf+CAWS2Ob0JYA=
+
+Name: res/drawable-xhdpi/ic_clear_search_api_holo_light.png
+SHA1-Digest: 3amzDMs5C1zU0+T2IQhw6+cxKro=
+
+Name: res/drawable-mdpi/action_bar_dark_right_green_button_enabled_pre
+ ssed.9.png
+SHA1-Digest: dz4C2eDx1tkD24Y5a2CdhJHlb2s=
+
+Name: res/drawable/action_bar_glyph_lux_compound.xml
+SHA1-Digest: GP+uBC0+IGuc3AyJfZi7wRKYXk4=
+
+Name: res/drawable-hdpi/stream_photo_activity_glyph_comments.png
+SHA1-Digest: 6IIHNJtFMS5tYgVbXTZ6shS4Q7E=
+
+Name: res/layout/row_pending_media.xml
+SHA1-Digest: J8/Y8xmOZFvPVlO1hK6qc/jUK9g=
+
+Name: res/layout/main.xml
+SHA1-Digest: qNlacH2G2GxM/rLXZE/JuTdYzKU=
+
+Name: res/drawable-mdpi/profile_header_scoreboard_left.png
+SHA1-Digest: V3cpmnsb21bgRmdPZLfc+jjO5dY=
+
+Name: res/drawable-xhdpi/button_large_blue_pressed.9.png
+SHA1-Digest: Xe8u4VYIcPf+KH0SXyfS6yRo9Rs=
+
+Name: res/drawable/action_bar_dark_bg.xml
+SHA1-Digest: VPbSeAeFLdAG4V9+uRjCHhJegBg=
+
+Name: res/drawable-hdpi/camera_edit_filter_background_repeat_horizonta
+ l.png
+SHA1-Digest: VrCET5Uinn4BSnGwnWu8NyL6Ing=
+
+Name: res/drawable-mdpi/action_bar_glyph_done_default.png
+SHA1-Digest: Yey3E2WQyPesIa/Dwa3ewvh6rC0=
+
+Name: assets/static_images/16.png
+SHA1-Digest: BL3quFbgYpIvmR21xgTrM8M0uew=
+
+Name: res/drawable-xhdpi/action_bar_dark_bg_tile_horizontal.png
+SHA1-Digest: ImL2FXL72zmituFeuVj2YAnYKVs=
+
+Name: res/drawable-mdpi/filter_icon_nashville.png
+SHA1-Digest: r5z7d1W/KTIrtGkrzpOZqTnLMRY=
+
+Name: res/drawable-xhdpi/camera_edit_filter_sierra_selected.png
+SHA1-Digest: 7lvP48d92MPok2U55QuWrnxWoSg=
+
+Name: res/drawable-hdpi/camera_shoot_glyph_browse.png
+SHA1-Digest: TQY5J6/8x7fzE3R7vbbkDNEie/k=
+
+Name: res/drawable/btn_shutter.xml
+SHA1-Digest: NgzzXrpsexm0+ZiurMImGP2BNMg=
+
+Name: res/drawable-mdpi/stream_photo_timestamp.png
+SHA1-Digest: jAwuny8sRCliT3WOBESQXG7ofY4=
+
+Name: res/drawable-mdpi/camera_edit_tiltshift_background.png
+SHA1-Digest: GL89NgnLx9GmEThNpljx82rvRIQ=
+
+Name: assets/filters/sutro/map.png
+SHA1-Digest: P087XlRm6Z5XVu/1LSdiu98HRGo=
+
+Name: res/drawable-hdpi/camera_edit_filter_nashville_default.png
+SHA1-Digest: UG9HlHLWGw76oePaS5arY5TxUC4=
+
+Name: res/drawable-mdpi/filter_icon_hudson.png
+SHA1-Digest: MQA8pf9ENlTcYzSUSus4Mksycaw=
+
+Name: res/drawable-hdpi/textfield_search_default_holo_dark.9.png
+SHA1-Digest: vZmsIPwpW/OceeyLBfAk95CwDfA=
+
+Name: res/drawable-mdpi/camera_edit_filter_kelvin_selected.png
+SHA1-Digest: 0My3Nv+D5FJyL3dhiW0OB/6+f4U=
+
+Name: res/drawable-mdpi/camera_shoot_buttonbar_button_default_pressed.
+ png
+SHA1-Digest: BQGUYDGz/uE/q3Ekc5mY04wNLw4=
+
+Name: res/drawable-mdpi/profile_header_bg_tile_horizontal.png
+SHA1-Digest: 1ehB5mCBl5F5V/oK2CoKJO04Uuc=
+
+Name: res/drawable-ldpi/notification_icon.png
+SHA1-Digest: VQZLAPV74WmDjDij3RI58qbbSPs=
+
+Name: res/drawable/camera_bg.xml
+SHA1-Digest: LCHE28E+U/a3VI+cWH8ry47GxiQ=
+
+Name: res/drawable/tab_bar_button_left.xml
+SHA1-Digest: fSpAnDID85sbd7xaxfU2WYEW1Yg=
+
+Name: res/drawable-xhdpi/tab_bar_button_bg_tile_horizontal_enabled.png
+SHA1-Digest: k9o8jobrbEwewWvumT+SoJjhOUA=
+
+Name: res/drawable-xhdpi/action_bar_glyph_cancel_pressed.png
+SHA1-Digest: BtSHqw8uJJXBiJRwIKy2ASWGqj8=
+
+Name: res/drawable-xhdpi/input_single_default.9.png
+SHA1-Digest: CxgoieJoUG7+9ItiMr2QiYQes2k=
+
+Name: assets/filters/brannan/border.png
+SHA1-Digest: NKdW24RXA5gHw3cZfYtbIKXcXDI=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_like_default.png
+SHA1-Digest: B0uJbk1gJI261Juqo9zOaKfiTuk=
+
+Name: res/drawable-hdpi/camera_crop_button_accept_default.9.png
+SHA1-Digest: aLU0/5pCwfgsR/5hplq2ahUZh+g=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: 7Ft/Rirt+l/JRX2KjDREScdbCZk=
+
+Name: res/drawable/button_action_bar_dark_right_green_button_bg.xml
+SHA1-Digest: JFp3gBi+dm7ppoMNAa9hPcDE5XI=
+
+Name: res/drawable-xhdpi/action_bar_dark_left.png
+SHA1-Digest: B9ZYy8odeVeC6RTfO053NbE7uoY=
+
+Name: res/drawable-xhdpi/camera_bg_tile.png
+SHA1-Digest: KRSUqIME4DQgbd8l4A+wSAxjIxw=
+
+Name: res/drawable/stream_photo_activity_button_like.xml
+SHA1-Digest: HDNHUrtAeGre6V39w2mmGNIfXiw=
+
+Name: res/drawable-mdpi/comment_bg_tile_horizontal.png
+SHA1-Digest: nMDDlRQcXpX8RZg4esVsBAQw+6s=
+
+Name: res/drawable-xhdpi/input_top.xml
+SHA1-Digest: JW2v7ZvhlP0iGqu+eafDop/RgLw=
+
+Name: res/drawable-hdpi/indicator_autocrop.png
+SHA1-Digest: QoBP9lAs0EIEcX8xbNIAtkbtZGQ=
+
+Name: res/drawable-mdpi/comment_submit_pressed_background.9.png
+SHA1-Digest: F91Hi31iMTHD/dYR9F4w6be/SGo=
+
+Name: res/drawable/button_button_group_view_switcher_bg.xml
+SHA1-Digest: XwZEexOwlKV5+O6D/Y8Nuaptbhw=
+
+Name: res/drawable-mdpi/tab_bar_button_right_enabled.png
+SHA1-Digest: Mv4jXf87VNe2Fbytf39rAKj1usY=
+
+Name: res/drawable-mdpi/ic_focus_focusing.9.png
+SHA1-Digest: YhrsPycQ1/l0co+H50xf5qNaS18=
+
+Name: res/drawable-hdpi/camera_edit_tiltshift_background.png
+SHA1-Digest: QeBoKGJ2O9ONwbeMS5Vnto8Knq8=
+
+Name: res/drawable-mdpi/action_bar_glyph_done_default_pressed.png
+SHA1-Digest: SUASITuMv12Q5BR3XbPSoB/8KNQ=
+
+Name: res/drawable-xhdpi/stream_photo_activity_glyph_comments.png
+SHA1-Digest: htCahMX0Z/KPxRLQWIu5G2zLWrU=
+
+Name: res/drawable-mdpi/input_middle_default.9.png
+SHA1-Digest: 9u9IpOdfYY+J4t+rsFTBaryU2OI=
+
+Name: res/drawable-mdpi/camera_edit_filter_lofi_selected.png
+SHA1-Digest: itF/uyKSxEHd2xPHh1Ru6GkqpU0=
+
+Name: res/drawable-hdpi/ic_clear_search_api_holo_light.png
+SHA1-Digest: lySLLFGrRykDN0crMWsDOJvAcPI=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_right_enabled_pressed.pn
+ g
+SHA1-Digest: kFtk3mZfKwmP1E/0Wj+XleIl/Ng=
+
+Name: assets/static_images/14.png
+SHA1-Digest: ojvu2/5FIpPhT5ldHH0yHabuNUc=
+
+Name: res/drawable/textfield_searchview_holo_dark.xml
+SHA1-Digest: Tvf7gza0wfckdYopS6JSCfEzw5g=
+
+Name: res/layout/fragment_find_friends.xml
+SHA1-Digest: vtsPJlPDO0x43kdmG+OgCMn7a2o=
+
+Name: assets/static_images/23.png
+SHA1-Digest: M2RXw6zCTu0smU/lzX1OZSsGvgM=
+
+Name: res/drawable-xhdpi/camera_edit_filter_1977_default.png
+SHA1-Digest: hfUO/dIFYe2aC5bKXoVX5SEjPzg=
+
+Name: res/layout/fragment_camera.xml
+SHA1-Digest: j7cLS3IXwd9WMXsCk0ytlFMT6Fc=
+
+Name: assets/filters/brannan/contrast_map.png
+SHA1-Digest: tsMCH8X/DhUA6CDE1Z/MIPq7tIQ=
+
+Name: res/drawable-xhdpi/action_bar_glyph_edit.png
+SHA1-Digest: oRFaS/K2L5YWSQuP2swFf6ewD18=
+
+Name: res/drawable-xhdpi/ic_focus_failed.9.png
+SHA1-Digest: ahHcdhxbbFFFrkdZ4UB8q0pzhNw=
+
+Name: res/drawable-xhdpi/input_middle.xml
+SHA1-Digest: vCt5EzhBCKYInJNDf1tHV8eY1fw=
+
+Name: res/drawable-xhdpi/input_bottom_pressed.9.png
+SHA1-Digest: OCxlYhwcKGH5jfeYkUybFLrRxjQ=
+
+Name: res/drawable-hdpi/action_bar_glyph_search.png
+SHA1-Digest: oqhIyTx/xFHH2rz9aT/dUu9zrX0=
+
+Name: res/layout/action_bar.xml
+SHA1-Digest: W8Iut1vm3hGBqaGfIgMfHn6ch+Q=
+
+Name: res/layout/action_bar_find_friends_signup_flow.xml
+SHA1-Digest: k0aF91LuX5pMlfh0KHJHIw/T3aI=
+
+Name: res/drawable-xhdpi/camera_edit_filter_xpro_default.png
+SHA1-Digest: LsqgWRRKFSj+JVhy2A41FhOcNUk=
+
+Name: res/drawable-mdpi/button_toggle_default.9.png
+SHA1-Digest: k6DAoetUwOJM1XCuV4tuidYMQ6k=
+
+Name: res/drawable-hdpi/action_bar_right_button_enabled.9.png
+SHA1-Digest: GRhl+Ifp4geutaIhYvqH4Ge3sis=
+
+Name: assets/static_images/7.png
+SHA1-Digest: I49u/f8i0TCRbj0s+gEHaOZSTfo=
+
+Name: res/drawable-hdpi/input_middle_default.9.png
+SHA1-Digest: Gw2a3L66vnCf0K34EzQHe5gW/Vs=
+
+Name: res/drawable-xhdpi/action_bar_glyph_switch_camera.png
+SHA1-Digest: I8P83ci7c4uZ2s9aRKM90QoEfyU=
+
+Name: res/layout/toast_inbox.xml
+SHA1-Digest: xiMP8X91m5weF33+hiiP3VGNGpw=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_comment_default_p
+ ressed.png
+SHA1-Digest: xjoLOQxSbPjB/gUls0Y6aYw0PkI=
+
+Name: res/drawable-xhdpi/camera_edit_filter_amaro_selected.png
+SHA1-Digest: EYwA8JfxIlR98bg9EoKkgw5Dg+4=
+
+Name: assets/filters/hudson/map.png
+SHA1-Digest: +9UKjlhXfPjrFFJc5zvJfU8u3Oo=
+
+Name: res/drawable-mdpi/filter_icon_sierra.png
+SHA1-Digest: h8ldXsHekLQVndUC9XQCGpkFcB4=
+
+Name: res/drawable-hdpi/camera_crop_button_cancel_default_pressed.9.pn
+ g
+SHA1-Digest: UegapT07XCAmPO5GhTG/eXN1gXY=
+
+Name: res/drawable-hdpi/button_toggle_default.9.png
+SHA1-Digest: jv/BEf9ARX4tEEzbhGvf4ThPdNg=
+
+Name: res/anim/fragment_slide_left_exit.xml
+SHA1-Digest: rSIVhAd+IR1qLYjDvq4r+IEPHGA=
+
+Name: res/drawable-mdpi/profile_follow_bg.9.png
+SHA1-Digest: TiVOpOYQLkiWqx5uuRw3TLkdujM=
+
+Name: res/drawable-xhdpi/profile_header_bg_tile_horizontal.png
+SHA1-Digest: 9YNfasnsq5RMZxUfWi3wD0Q8lAM=
+
+Name: res/drawable-hdpi/filter_icon_amaro.png
+SHA1-Digest: UnoJaZExaKlapGuXschCvGEYw2U=
+
+Name: res/drawable-hdpi/profile_anonymous_user.jpg
+SHA1-Digest: vdwFuXRrlnrryogUnb7bHaPn8F0=
+
+Name: res/drawable-mdpi/action_bar_glyph_tiltshift_default.png
+SHA1-Digest: F8OMaVU8cbr7SwepRhUBvt3XXg8=
+
+Name: res/drawable-mdpi/filter_icon_amaro.png
+SHA1-Digest: C75oCadUEVBxW4LnmvPRyQkHqJg=
+
+Name: res/drawable-xhdpi/profile_header_scoreboard_right.png
+SHA1-Digest: 8IzT+w+328obwwdDI1drI/H8cuo=
+
+Name: res/drawable/follow_button_text_color.xml
+SHA1-Digest: wIoCXCFn1bBcTVgayCYNtspiAy8=
+
+Name: assets/filters/shared/soft_light_map.png
+SHA1-Digest: PWGLbmgiGRdH/oLu8J9lhpAQKOI=
+
+Name: res/drawable-hdpi/tab_bar_glyph_feed.png
+SHA1-Digest: +A7oOfts49j6r8rOGvYPmStZVHQ=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_right_enabled.png
+SHA1-Digest: CLl9kG5hbRmn/wS6oLWZzDIt2dI=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_comment_default_
+ pressed.png
+SHA1-Digest: ZJEbBdW7J3Avgq4Owtw1Gar+Cg8=
+
+Name: res/drawable-hdpi/camera_edit_filter_valencia_default.png
+SHA1-Digest: wV8pCX512a/NI15mlKQclo1/FBY=
+
+Name: res/drawable-hdpi/action_bar_dark_right.png
+SHA1-Digest: PUoS8Wa6wLK+VSUrtIGDE9x5yqg=
+
+Name: res/layout/dialog_map.xml
+SHA1-Digest: eTMfeyEYppxURg0l+tAcSFBPmtg=
+
+Name: res/drawable-hdpi/location_glyph_search.png
+SHA1-Digest: 6cS8W2D9CYamat/+sragkGOVBR0=
+
+Name: res/drawable-mdpi/button_small_red.9.png
+SHA1-Digest: 5fzLJj6B4yjp1WgDbULIBbJSs6w=
+
+Name: res/anim/decelerate_quint.xml
+SHA1-Digest: Wgr57MFq+AQ+nnmEr/Vj7SEz7EY=
+
+Name: res/drawable-xhdpi/button_large_green.9.png
+SHA1-Digest: ay5RyHbcGA6UMPZDizHvtvh+BTg=
+
+Name: assets/filters/toaster/soft_light_map.png
+SHA1-Digest: 06IdhH64JyeEmTqshiyBUfsFekw=
+
+Name: res/drawable-hdpi/camera_edit_filter_rise_default.png
+SHA1-Digest: R5EraptJYglMl31FzzBNDx+PfOA=
+
+Name: res/drawable-mdpi/camera_edit_filter_lofi_default.png
+SHA1-Digest: LDWnCZVczeCgHbO0zETW3oUI2Ow=
+
+Name: res/layout/camera_tap_to_focus_toast.xml
+SHA1-Digest: lbzQFHqFgczX9PTJuUvGX0XNQYw=
+
+Name: res/drawable-hdpi/camera_edit_filter_sierra_default.png
+SHA1-Digest: W0Xlc4774QDvt1WGVYci1YVpzwk=
+
+Name: res/drawable-mdpi/tab_bar_divider.png
+SHA1-Digest: QuH99+JyjH/X3pl+lzIfCmGHycc=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_left_enabled_pressed.png
+SHA1-Digest: pUCPtSJwdlPZgMUY3txMzQKXeFk=
+
+Name: res/drawable/button_large_gray_bg.xml
+SHA1-Digest: BlJJetNusYqXEEAZ0jStRvj+MFw=
+
+Name: res/drawable-mdpi/input_top_pressed.9.png
+SHA1-Digest: 5630iBXgo7oIhLOxYFEIDrXWL2g=
+
+Name: res/drawable-xhdpi/action_bar_dark_right_green_button_enabled_pr
+ essed.9.png
+SHA1-Digest: 83Pjyx6W0VApYB7snbnraWK6u9I=
+
+Name: res/drawable/action_bar_tiltshift_compound.xml
+SHA1-Digest: Fv95UIdojeQMgMYnjNOFCfs1+HY=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_left_enabled.png
+SHA1-Digest: zY8aBgCuI9KljM21bvS+fLyxjP4=
+
+Name: res/drawable-ldpi/action_bar_glyph_refresh_spinner_dark.png
+SHA1-Digest: PeppiBkhOCQ5ME7U+VEaTTAoTkE=
+
+Name: res/drawable-mdpi/filter_icon_rise.png
+SHA1-Digest: PJDu6zZd3XQuhtiD6d7TH84/d0Y=
+
+Name: res/drawable-hdpi/action_bar_glyph_flash_on.png
+SHA1-Digest: j6k9S3pTtRIDuYY7kfz4SeYHWkk=
+
+Name: res/layout/fragment_login.xml
+SHA1-Digest: Gt3SVJuzo0AQUNz87WAEvwU30aM=
+
+Name: res/drawable-mdpi/action_bar_dark_right_button_enabled.9.png
+SHA1-Digest: 4Q03TYIog4F4oEXy7YIYk4af1aY=
+
+Name: res/layout/layout_placeholder.xml
+SHA1-Digest: ZRNEs73UF83bf2LRD9UyJtIjgyc=
+
+Name: res/drawable-hdpi/list_checkbox_checked_active.png
+SHA1-Digest: z0BCEzU+Vc+NHTSQ2C8qZ9cwUKA=
+
+Name: res/drawable-hdpi/tab_bar_button_left_selected_pressed.png
+SHA1-Digest: VQTUmw70I7GRUHYo3lbU2C5T/jI=
+
+Name: res/drawable-hdpi/button_large_green_pressed.9.png
+SHA1-Digest: 8lTwh0yNIjFl5m6pPxe4f9KSqHU=
+
+Name: res/drawable-hdpi/hud_spinner.png
+SHA1-Digest: FCu7AxP/1x1zgtFB+al2/SWer3I=
+
+Name: res/drawable-hdpi/action_bar_bg_tile_horizontal.png
+SHA1-Digest: aBygNhaL5DzCz+wC5KfOSmXqz5Y=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_liked_default_pr
+ essed.png
+SHA1-Digest: IL4n9FghqVRIvNALm/raIUc2xR8=
+
+Name: res/drawable-xhdpi/camera_edit_filter_inkwell_selected.png
+SHA1-Digest: itCd3mNtu7GPNw8A67xofNtRRFQ=
+
+Name: assets/static_images/15.png
+SHA1-Digest: 8Hpx9Fm7mGGY2fbPy92NnjiyE7E=
+
+Name: res/drawable-hdpi/action_bar_right_button_enabled_pressed.9.png
+SHA1-Digest: 9c5Xsx1WIRGj013Iivo/7snG7B4=
+
+Name: res/drawable-hdpi/profile_header_avatar_overlay.png
+SHA1-Digest: qfraaffSthVJBOGHE6D4Ykptdo4=
+
+Name: res/drawable-xhdpi/tab_bar_button_left_selected.png
+SHA1-Digest: bwOoctd5chX0J6cCNv6vGkVbh+U=
+
+Name: res/layout/tab_bar_button_news.xml
+SHA1-Digest: M4+bd37AtsgCz8Iyr3v64QcD5lI=
+
+Name: res/drawable-mdpi/camera_edit_filter_toaster_default.png
+SHA1-Digest: uHIlPt+JxUDHoFP5qP4rdGr5gsg=
+
+Name: res/drawable/button_comment_delete_toggle_bg.xml
+SHA1-Digest: ALFrnqK1jruROO/lWAvkkMgCvvo=
+
+Name: assets/filters/valencia/gradient_map.png
+SHA1-Digest: 8ejfIw4XokWkGfmwprqeJz/JJCo=
+
+Name: res/drawable/ic_clear_holo_light.xml
+SHA1-Digest: AaHWzEhRZEOdMyDlctiIW404LrU=
+
+Name: res/drawable-mdpi/tab_bar_button_right_enabled_pressed.png
+SHA1-Digest: PCmBFM/VsrJLGoPc9DQtifw6Vf0=
+
+Name: res/drawable-xhdpi/ic_action_search.png
+SHA1-Digest: WzSVDDIHZpn0cFeuxgKRJete4TU=
+
+Name: res/drawable-xhdpi/camera_edit_filter_normal_selected.png
+SHA1-Digest: WC3GzgXx4mY4Sj+iDaIvzw4rijs=
+
+Name: res/layout/progress_dialog.xml
+SHA1-Digest: w5h+vaX215zDd2XGNaTejP2paiE=
+
+Name: res/layout/layout_profile_badge_bg.xml
+SHA1-Digest: A1OWkCks7R3u4BI7MezhoPvPwxo=
+
+Name: res/drawable-hdpi/filter_icon_nashville.png
+SHA1-Digest: ectIBCWMO6UWN6fl4lLZp33Lv6Y=
+
+Name: res/drawable-hdpi/list_checkbox_unchecked_active.png
+SHA1-Digest: /jwb4ipEJeiJ1Cy11NL0G1i6mBY=
+
+Name: res/drawable-mdpi/action_bar_dark_right.png
+SHA1-Digest: hqQsTEHz8YOreg5/TbnBamR3jIo=
+
+Name: res/layout/row_powered_by_foursquare.xml
+SHA1-Digest: X2PJan4MlY3SV40qEGiZypGisfQ=
+
+Name: res/drawable/profile_button_follow.xml
+SHA1-Digest: aBzOZx9TewK+q7PWMx6p5uD3Kq0=
+
+Name: res/drawable-mdpi/action_bar_glyph_flash_off.png
+SHA1-Digest: FhB8G3CZSo6POx1SCrbnFmknDhA=
+
+Name: res/drawable-ldpi/ic_launcher.png
+SHA1-Digest: i7vxaosoiS+9HzKB7ZgIsXMYRLY=
+
+Name: res/drawable-mdpi/action_bar_glyph_flash_on.png
+SHA1-Digest: 6EQLQCuXyYynWFM2Aj5ND561uTY=
+
+Name: assets/filters/walden/map.png
+SHA1-Digest: hQjoH+5x8g5mCIKuPfSzMjnQa0k=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_bg_tile_horizontal_enabl
+ ed.png
+SHA1-Digest: cVrCKIQhqIxrV8YYS6N/j/HmAOc=
+
+Name: res/drawable/location_poweredby_background.xml
+SHA1-Digest: LaqD5gjaeT/ElCN0/GnzTqTAuFU=
+
+Name: res/drawable-hdpi/close.png
+SHA1-Digest: P3HE/cN1DH97qEFhaWUqiBLjuUY=
+
+Name: assets/filters/sierra/soft_light.png
+SHA1-Digest: QDDK9SHY0NVUDoqkygNd6NmS+Rg=
+
+Name: res/anim/rotate_spinner.xml
+SHA1-Digest: DUW6mlstUKXVRMKNDyVkj0FCe0M=
+
+Name: assets/static_images/22.png
+SHA1-Digest: H8ODdbOM9R4EudR49Q26GDJx9SU=
+
+Name: res/drawable-hdpi/magnifying_glass.png
+SHA1-Digest: 1gRzC0G68xxiZ3GrzlqbTFJu0vs=
+
+Name: assets/static_images/6.png
+SHA1-Digest: Tk/13Z+eW38TQ42kKrsD2kmTlkw=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_liked_default_pre
+ ssed.png
+SHA1-Digest: iWZcp+CRh/AUzK2uYYhBGazbAUg=
+
+Name: res/layout/fragment_filter.xml
+SHA1-Digest: oD6dZML90jy4vKwOouq+79W4gx8=
+
+Name: res/drawable-ldpi/action_bar_glyph_refresh_spinner.png
+SHA1-Digest: faVHDIotZWzq7JRBMoM/STLVF4M=
+
+Name: assets/filters/toaster/metal.pkm
+SHA1-Digest: Ixm+AbAuP7Ja8vkuS6aeSXHTyBk=
+
+Name: res/layout/layout_comment_thread.xml
+SHA1-Digest: 2fF6KaxocIUIIjHt8Jzt2nw0VtI=
+
+Name: assets/filters/toaster/color_shift_map.png
+SHA1-Digest: pU3Q20c+vHT3/PzrCizLkNb05+g=
+
+Name: res/drawable-mdpi/action_bar_glyph_lux.png
+SHA1-Digest: /+SYIIY/6aYPyagqEUHCyRhYKbU=
+
+Name: res/drawable-hdpi/camera_crop_handle_default.png
+SHA1-Digest: blzr3u94n7cM5/7gWsiY3NMg0N8=
+
+Name: res/drawable-mdpi/list_checkbox_checked_default.png
+SHA1-Digest: WgzgHzQJIGafFXjKXjBt+RlOnZM=
+
+Name: res/drawable-xhdpi/comment_glyph_remove_confirm.png
+SHA1-Digest: 2lLiJx1nvDzV83zQjwHUloB2GuY=
+
+Name: res/drawable-hdpi/stream_photo_location_disabled.png
+SHA1-Digest: skD7qzG1hMCiUvm7DxioNWEZQYs=
+
+Name: res/drawable-mdpi/stream_photo_header_glyph_timestamp.png
+SHA1-Digest: cVUxJA3aVNMyQ11w1XKPop+e1XU=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: PtJsCfV0YDd5i02vWMyo7cOupxY=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_left_enabled.png
+SHA1-Digest: FOcNFMLs1JZy4o49LqBAokNZbIw=
+
+Name: assets/static_images/17.png
+SHA1-Digest: nqmxnmKGxgHpZSBWKXdCiDGUxTM=
+
+Name: res/layout/row_more.xml
+SHA1-Digest: eSIqd8TF7nPUzJzZjg6f22Fl42s=
+
+Name: res/drawable-mdpi/comment_submit_default_background.9.png
+SHA1-Digest: 7saU14WiP32UyYajIG+7cCYWGQ4=
+
+Name: res/layout/layout_webview.xml
+SHA1-Digest: 1B10brLKzzLrTBCcBxhsKPtLykg=
+
+Name: res/drawable-xhdpi/action_bar_dark_left_button_enabled.9.png
+SHA1-Digest: K2zBZLbp/kSKJ+RATVHo9emZXPI=
+
+Name: res/drawable-mdpi/filter_icon_sutro.png
+SHA1-Digest: WGiTnqm0iH5OidzHW298crXZMTs=
+
+Name: res/drawable-hdpi/facebook_icon.png
+SHA1-Digest: V2LEVKYg2PFb0nYYOBnKjQliS/s=
+
+Name: res/drawable-hdpi/notification_icon.png
+SHA1-Digest: u+gxtwwL4vuM5vb3iwoxyfrYgvo=
+
+Name: assets/filters/rise/map.png
+SHA1-Digest: meoEe1Bel9awbGsHMbHfTAnLIQA=
+
+Name: res/drawable-hdpi/action_bar_glyph_lux.png
+SHA1-Digest: //3fsShTZwRI7++wyXt20MQMGls=
+
+Name: res/anim/dialog_exit.xml
+SHA1-Digest: kT74L/BhJNsnD68DHfbPazm4Des=
+
+Name: res/drawable-xhdpi/camera_edit_filter_inkwell_default.png
+SHA1-Digest: uLGaOpmiuSwjxBbw6B6AcNvWapI=
+
+Name: res/drawable-hdpi/tab_bar_button_bg_tile_horizontal_selected.png
+SHA1-Digest: jwLTKSWZztghlx3n6EsJwfnYXf0=
+
+Name: res/drawable-xhdpi/tab_bar_button_right_selected.png
+SHA1-Digest: Kw7W9w0Plpfx+SDOQD4m/T9tFT0=
+
+Name: res/drawable/action_bar_dark_right_button.xml
+SHA1-Digest: 0vZIVb3vBwSP0nLK2wobvU7dhJ4=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal1.p
+ ng
+SHA1-Digest: SGProtBGnM5UJqCa1yRtB4UMivM=
+
+Name: res/layout/fragment_filter_filter_button.xml
+SHA1-Digest: UCjDeKGMp/5CNeU2SE6iHdsf61k=
+
+Name: res/drawable-xhdpi/camera_shoot_buttonbar_button_default_pressed
+ .png
+SHA1-Digest: LLQBHNYqgw72Th4kSE1H+4kxWh8=
+
+Name: res/layout/camera_preview_frame.xml
+SHA1-Digest: CNrr/GyrMSqy/+Aa2v3n/rVByNw=
+
+Name: res/drawable/bg_simple_row.xml
+SHA1-Digest: J+Ui/9UySubBWQGQvzT2JlLexPY=
+
+Name: res/drawable-mdpi/button_small_green.9.png
+SHA1-Digest: vlSldAACWFd+MWQdkl9aFOlh58A=
+
+Name: res/drawable-hdpi/tab_bar_button_left_selected.png
+SHA1-Digest: Nj7S9aldeSLae49dw6a6GHl4jOA=
+
+Name: res/drawable-xhdpi/camera_edit_filter_hefe_default.png
+SHA1-Digest: d4CnwXPOzlwq2UyO5nMiD72jqpk=
+
+Name: res/drawable-hdpi/location_poweredby_background_repeat_horizonta
+ l.png
+SHA1-Digest: 4p9C0ic+cwEXJJ1YG5fUjIhGHa8=
+
+Name: res/drawable-xhdpi/stream_photo_activity_glyph_app.png
+SHA1-Digest: y2N5LiSlCNgnvkXnnRaEO8s/k4A=
+
+Name: res/drawable-mdpi/filter_icon_normal.png
+SHA1-Digest: VmZHiTqbZ7oSke9V9/mtpUckLwI=
+
+Name: res/drawable-mdpi/filter_icon_valencia.png
+SHA1-Digest: ew6Qpp2exHXuE95xxC5jk20CGUQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest: bDeL350UaNjVFNhttvaS7LZCv5A=
+
+Name: res/drawable-mdpi/action_bar_glyph_tiltshift_circle.png
+SHA1-Digest: AJNnjpVp1gA5Ek0XlssBHOj8wac=
+
+Name: res/drawable-xhdpi/action_bar_glyph_next_default_pressed.png
+SHA1-Digest: YIFJk55Bwauq9n62TmQOdJ+j5Qk=
+
+Name: assets/filters/sierra/vignette.png
+SHA1-Digest: fYo6g/Wuw0QUYeBbqtr3Mre60fU=
+
+Name: res/drawable-xhdpi/action_bar_left_button_enabled_pressed.9.png
+SHA1-Digest: W5nCk9HvZU5ZT2aHOREbHqhsdLM=
+
+Name: res/layout/row_simple_text.xml
+SHA1-Digest: e3zy+XzM6wan09kKxWS50nQfmJo=
+
+Name: res/drawable/camera_shoot_buttonbar_button.xml
+SHA1-Digest: 6YJ9GG8U4yWQFXyCDFsDq2RQQYE=
+
+Name: res/drawable-hdpi/profile_header_bg_tile_horizontal.png
+SHA1-Digest: uhgrIq8zOSUMxqyFabshPWXoqsw=
+
+Name: res/drawable-mdpi/action_bar_dark_left.png
+SHA1-Digest: iwRKfzzw38S0wmN5HvioZek6F+0=
+
+Name: res/drawable/close.png
+SHA1-Digest: Nwlm5aDJGXbo6eG5hVvbrq4/cVk=
+
+Name: res/drawable-mdpi/notification_icon.png
+SHA1-Digest: W0/hsESOirWXVALx2vBPKlfOa+g=
+
+Name: assets/filters/amaro/overlay_map.png
+SHA1-Digest: laYnX8Ok2Vt+WLKj7/8BSZJu77w=
+
+Name: res/drawable-mdpi/action_bar_glyph_done.png
+SHA1-Digest: VfqkIxD93qWPmp0kxouecWyOrHk=
+
+Name: res/drawable-hdpi/input_bottom_default.9.png
+SHA1-Digest: ERrt9izMyQrCMmXFrt+x/g+gjzU=
+
+Name: res/drawable-mdpi/indicator_autocrop.png
+SHA1-Digest: c3SYXqmpjvg6lGlOqn+3yEIcZZs=
+
+Name: res/drawable/stream_photo_actions_button_more.xml
+SHA1-Digest: AWPVM1NGtmwPGSjYsoFH4opf/7U=
+
+Name: ch/boye/httpclientandroidlib/impl/conn/tsccm/doc-files/tsccm-str
+ ucture.png
+SHA1-Digest: uDfuPcapHCebx1doG2uvpb2ON2k=
+
+Name: classes.dex
+SHA1-Digest: KI+MrhLBCV2HvHDcHwi1AapRKCM=
+
+Name: res/layout/action_bar_camera_controls.xml
+SHA1-Digest: UWp1QOilmbE1XkD7o49SBx9KcEI=
+
+Name: res/drawable-hdpi/action_bar_glyph_pressed_overlay.png
+SHA1-Digest: 2btYc8rp+ElP5s1wqSIfwro9e6c=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal6.p
+ ng
+SHA1-Digest: YZB24TKy7lZnGXqVB8ZkNOdWD1w=
+
+Name: res/drawable-hdpi/action_bar_glyph_switch_camera.png
+SHA1-Digest: iYTW+sM5kMu3OFgow/zJIEdt7G0=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_like_default_pres
+ sed.png
+SHA1-Digest: FkoZHm3QGMfDqEhzilc0jMkZTzQ=
+
+Name: res/drawable-mdpi/button_large_green_pressed.9.png
+SHA1-Digest: 3JuSJKXSVZwdpIBd7S5IhkdBCtU=
+
+Name: res/layout/twitter_auth.xml
+SHA1-Digest: xq9y+udkdfwn4MxkYvWWFBVtMzA=
+
+Name: res/drawable-mdpi/upload_progress_background_repeat_horizontal.p
+ ng
+SHA1-Digest: PSdnF/G75+xZT1jd2IDcvUmwWpY=
+
+Name: res/drawable-hdpi/camera_edit_filter_toaster_default.png
+SHA1-Digest: VypjRVyxUqbeC626xqzjChSs4y4=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_bg_tile_horizontal_enab
+ led_pressed.png
+SHA1-Digest: 6nR+PMZ3DGJqcN+NoIcgMwRFuAw=
+
+Name: res/drawable/action_bar_glyph_next.xml
+SHA1-Digest: FpM1UsxJVwdV2NNT/0iJfhMUuis=
+
+Name: res/layout/layout_search_bar.xml
+SHA1-Digest: 41rrPsIYdMxIeaHKPws3LoHqkjU=
+
+Name: res/drawable-mdpi/action_bar_dark_bg_tile_horizontal.png
+SHA1-Digest: xo9+Hkpi39sUC43+EV2epR979BI=
+
+Name: res/drawable-mdpi/ic_action_search.png
+SHA1-Digest: XjltJdEB3tvakTn9CN7KwdaNT68=
+
+Name: res/drawable-hdpi/camera_edit_filter_inkwell_selected.png
+SHA1-Digest: 1H9BifbrQJEUcxJR2TVDmEacrPw=
+
+Name: res/drawable/progress_indeterminate_horizontal.xml
+SHA1-Digest: pP7IGcYqs+U2ONklPUlOG18ZZXs=
+
+Name: res/drawable/tab_bar_button_right.xml
+SHA1-Digest: ANuJfkG8V0F4B9fp0SrOof+qSs8=
+
+Name: res/drawable-xhdpi-v11/notification_icon.png
+SHA1-Digest: ZN9FD/9lYfNPE9uOZWyIJvB/7h8=
+
+Name: assets/filters/shared/vignette_map_plus_darker.png
+SHA1-Digest: ujJptEQLS1KTCAuuZRl3AOjxuzM=
+
+Name: res/drawable-hdpi/profile_header_scoreboard_bg_tile_horizontal.p
+ ng
+SHA1-Digest: SOs8uImn/Luirz3DW5r4jHGm7bY=
+
+Name: assets/filters/sutro/edge_burn.pkm
+SHA1-Digest: nguffrmjCC+V14/guCTFCu1cy4M=
+
+Name: res/drawable-hdpi/comment_glyph_remove.png
+SHA1-Digest: HX23X7T/YFSfAvY6wD9jXogs5kc=
+
+Name: res/drawable-xhdpi/camera_edit_filter_hudson_selected.png
+SHA1-Digest: +Lffvc26NY8UDfZJCG4CzcnlsqI=
+
+Name: assets/filters/sierra/smoke.png
+SHA1-Digest: RL5trMgUAy7RBDyzDZ+bIwTVOJM=
+
+Name: res/drawable-mdpi/button_small_green_pressed.9.png
+SHA1-Digest: jghbUVrQjtHcp92AX9MVj+Q7a4o=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_right_enabled.png
+SHA1-Digest: AMxa4QPvwFLxWCcwORadpGIq7ic=
+
+Name: res/drawable-mdpi/textfield_search_default_holo_dark.9.png
+SHA1-Digest: 8TiO9elWi6P3SXKl7Vm9QemxiVc=
+
+Name: res/drawable-xhdpi/input_top_pressed.9.png
+SHA1-Digest: v/+Yau66yWuF0bfXkqVV8MG8/tE=
+
+Name: res/drawable-xhdpi/input_middle_default.9.png
+SHA1-Digest: SsK+kKqdUy7brhXwQt5jLmRT8F8=
+
+Name: res/drawable-hdpi/comment_input_background.9.png
+SHA1-Digest: dbbG0s7jasCKrX6YGDQAWK1O/Ao=
+
+Name: assets/filters/lord_kelvin/map.png
+SHA1-Digest: 4gNPpqht/KqeIDk1g7QmR5F3oVU=
+
+Name: res/drawable-hdpi/input_top_default.9.png
+SHA1-Digest: 3rgZgBLHj6Q9iKTm4tmiPlI+Fak=
+
+Name: res/drawable-mdpi/list_checkbox_unchecked_active.png
+SHA1-Digest: rB6AEUvlonAjyV2LDDoPo4Pnc4Y=
+
+Name: res/drawable-xhdpi/camera_crop_button_cancel_default.9.png
+SHA1-Digest: eDUHq9FxDkCPPLEDXfNgT8FrcaE=
+
+Name: res/drawable-xhdpi/action_bar_glyph_tiltshift_circle.png
+SHA1-Digest: oMw79e4vVSm4RvNRb2bbMPIclfQ=
+
+Name: res/drawable-mdpi/camera_edit_filter_inkwell_default.png
+SHA1-Digest: TkFPRwsxI8PwSCiNqFiNcl8zV00=
+
+Name: res/drawable-mdpi/list_checkbox_checked_active.png
+SHA1-Digest: TEUE5J1pvWXGOHIXsuZ30jgx8rA=
+
+Name: res/drawable-hdpi/action_bar_glyph_tiltshift_default.png
+SHA1-Digest: 5tk3dYuwajl9ubwfAQEj4an4dkE=
+
+Name: assets/static_images/21.png
+SHA1-Digest: XOn1ktYE80GDqdQiG8uD4uDxma4=
+
+Name: res/drawable-hdpi/list_tappable.png
+SHA1-Digest: DDR3Y5NfYTVXjckNGnnYAJKcU68=
+
+Name: res/drawable-hdpi/tab_bar_button_right_selected_pressed.png
+SHA1-Digest: yjJy4dKzEyQUi41ZHoZZApPvivU=
+
+Name: res/drawable-mdpi/camera_shoot_buttonbar_side.png
+SHA1-Digest: OoMKcaoaDEeJO6BoyW/MYO4qzlk=
+
+Name: res/drawable-xhdpi/camera_edit_filter_sutro_default.png
+SHA1-Digest: G7zHk0g97CA0IouTat5umpyGStY=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_liked_default.png
+SHA1-Digest: MthS0vpdZvQWHXPGsgX5vp0xy0I=
+
+Name: res/drawable-mdpi/stream_photo_activity_glyph_app.png
+SHA1-Digest: dNoYuzAhSWT4uLoNwCqBQ9QBAbU=
+
+Name: res/drawable-hdpi/camera_shoot_buttonbar_button_default.png
+SHA1-Digest: FOpcoa89qtJIdQh78vC77SlDdnY=
+
+Name: res/drawable-xhdpi/magnifying_glass.png
+SHA1-Digest: lQb4iWOHakHv9oTcRYZGXstdh64=
+
+Name: res/drawable-mdpi/ic_clear_search_api_holo_light.png
+SHA1-Digest: QAFEm0zCvZ4Xmc8sOzVOr0LSD4k=
+
+Name: res/drawable-hdpi/action_bar_glyph_lux_on.png
+SHA1-Digest: +LjbdTsOfo9/MrTzHypeZ+V0AQU=
+
+Name: res/drawable-hdpi/camera_crop_button_accept_default_pressed.9.pn
+ g
+SHA1-Digest: bgW1HMHxq5yQIs7uPdiW3zTQQ/o=
+
+Name: res/drawable-mdpi/tab_bar_button_right_selected.png
+SHA1-Digest: 3pH/qMeXChg9ueFoIB5wM2W2Xes=
+
+Name: res/drawable-xhdpi/action_bar_glyph_frame_off.png
+SHA1-Digest: 02YesuRmR8jBrjc30Y2uvFbDGPA=
+
+Name: res/drawable-mdpi/list_tappable.png
+SHA1-Digest: W4oevfSKwFvm/tvg/Oq8W3MxjPc=
+
+Name: assets/filters/x_pro2/border.png
+SHA1-Digest: rqIClCpxokh5oCgoDoPnlRrw0SU=
+
+Name: res/layout/layout_doubletap_heart.xml
+SHA1-Digest: 3r+tk4nGbbjyLMnzlE7FlabInfU=
+
+Name: res/layout/fragment_search.xml
+SHA1-Digest: OSgT5US5ARdvHVlWJh2swXFV4a8=
+
+Name: res/drawable-xhdpi/tab_bar_button_bg_tile_horizontal_selected_pr
+ essed.png
+SHA1-Digest: LYW9GOmFFTGwOlE/FytXxRkIO4g=
+
+Name: res/anim/fragment_slide_left_enter.xml
+SHA1-Digest: B7Cwqj/27B/0QEHSyZY4d7GiOJA=
+
+Name: res/layout/tab_bar_button_profile.xml
+SHA1-Digest: j8gqy/bWmisrirFBAWoSRnEhU8k=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_liked_default.pn
+ g
+SHA1-Digest: t5qMe4UdlRMi6ZNLhHP5T6+G2co=
+
+Name: res/drawable-hdpi/action_bar_dark_right_green_button_enabled_pre
+ ssed.9.png
+SHA1-Digest: +TZ1ofTvW2QbbsNQpboixqRLHbc=
+
+Name: assets/filters/sierra/smoke.pkm
+SHA1-Digest: VWvRu5EfbUB7OrDgKkVIBW/Ci2g=
+
+Name: res/layout/layout_button_group_view_switcher.xml
+SHA1-Digest: a9cOJ5t5jQVe19SLUgU5A+j81CQ=
+
+Name: assets/filters/shared/edge_burn.pkm
+SHA1-Digest: CJZ4uEaJw0ZpkBYPn/tjQnCBTC0=
+
+Name: res/drawable-xhdpi/camera_edit_filter_nofilter_selected.png
+SHA1-Digest: WC3GzgXx4mY4Sj+iDaIvzw4rijs=
+
+Name: assets/filters/hefe/soft_light_map.png
+SHA1-Digest: vR/gGhEmwSGHMnaTESCjG7OW3YY=
+
+Name: res/drawable-xhdpi/camera_edit_filter_brannan_default.png
+SHA1-Digest: 8V22ouHr2e/HFZpeVW8VZEnyJDw=
+
+Name: assets/filters/sierra/vignette.pkm
+SHA1-Digest: UKbtszur37eLPE4hqZXHCb/UK08=
+
+Name: res/drawable-mdpi/filter_picker_highlight.png
+SHA1-Digest: Xkxcu6/+EliwGSq57mCFI6taSCU=
+
+Name: res/drawable-mdpi/action_bar_glyph_frame_off.png
+SHA1-Digest: S1uU5jxg5gJ3I/pUI9OOdoT0Xto=
+
+Name: res/drawable-xhdpi/comment_submit_pressed_background.9.png
+SHA1-Digest: G0RnQVe5OA9kzZmjt/tma3nI9yE=
+
+Name: res/drawable-hdpi/action_bar_glyph_tiltshift.png
+SHA1-Digest: aLzkEO4pDy4LCE+cj+j+Rxfl4dY=
+
+Name: res/drawable-hdpi/camera_edit_filter_earlybird_selected.png
+SHA1-Digest: 2sVSxR7O9GZWaTYK49MoTYhYDZg=
+
+Name: res/drawable-xhdpi/action_bar_dark_right_button_enabled_pressed.
+ 9.png
+SHA1-Digest: Bs62N8Vp2lz066er27VNk1DHeas=
+
+Name: res/drawable-hdpi/camera_shoot_buttonbar_bg_repeat_horizontal.pn
+ g
+SHA1-Digest: Ni9xtlRj/S/Pr7qHLjtCUMLlPAI=
+
+Name: res/drawable-xhdpi/tab_bar_glyph_feed.png
+SHA1-Digest: JcQSkSLgexUK8rAWQdZuowWd64I=
+
+Name: res/drawable-mdpi/stream_photo_location.png
+SHA1-Digest: qtxdKGonFpHpXaNF11Sads9GbBE=
+
+Name: res/drawable-hdpi/filter_icon_x_pro2.png
+SHA1-Digest: +3RJjFR5h7a/+fIPj59/4TJIhgo=
+
+Name: res/drawable-xhdpi/camera_edit_filter_hudson_default.png
+SHA1-Digest: pdDQYGO+7AP4iVYhSqnUi50DTpQ=
+
+Name: assets/filters/hudson/border.png
+SHA1-Digest: AfSk2wEaVOPbAJ8BW7vTwsZ7YKw=
+
+Name: res/drawable-mdpi/filter_picker_tray.png
+SHA1-Digest: Srbmocg6vUxR2bD9jPDyYcVWQTo=
+
+Name: res/drawable/white_square.xml
+SHA1-Digest: UuI4OQvWOPyN2sZtErmrdD9l2IY=
+
+Name: res/drawable-hdpi/tab_bar_button_right_enabled_pressed.png
+SHA1-Digest: KPvOo0k0sfvK44GGebRd1skvyBQ=
+
+Name: res/drawable-mdpi/doubletap_heart.png
+SHA1-Digest: /3JSUdbcCdgqQCC0CWnXNJOb52g=
+
+Name: res/drawable-hdpi/action_bar_glyph_next_default_pressed.png
+SHA1-Digest: SvAKmz6CWaV4WOtq1ktaySoz7xg=
+
+Name: res/drawable-mdpi/camera_edit_filter_normal_default.png
+SHA1-Digest: Lqq008NPFc+A5Bgm+OIil02GICE=
+
+Name: res/drawable-mdpi-v11/notification_icon.png
+SHA1-Digest: 46WWU7D0rhCSN0FBG1ALNld5l+g=
+
+Name: res/drawable-xhdpi/camera_crop_handle_default.png
+SHA1-Digest: a0qhqlXe9R5fCQ4heKGTVH1ZaT8=
+
+Name: res/drawable-mdpi/action_bar_glyph_flash_auto.png
+SHA1-Digest: oGTuuKVa0GIJ1P9uG8PRheKjy60=
+
+Name: res/drawable-xhdpi/stream_photo_header_glyph_location.png
+SHA1-Digest: fJLHhXx7cXcv5LX4cXNkOys6N20=
+
+Name: res/drawable-mdpi/camera_edit_filter_valencia_selected.png
+SHA1-Digest: cxWDyFK3gwTUiu1798nn1SH1lgI=
+
+Name: res/drawable-mdpi/location_poweredby.png
+SHA1-Digest: d2YxqAtxss4etIbkKDZGQ6iSV00=
+
+Name: res/drawable-xhdpi/tab_bar_glyph_news.png
+SHA1-Digest: B2vKJDe0MSC8vFtZ3/VLg1LLa7E=
+
+Name: res/drawable-xhdpi/camera_edit_filter_toaster_default.png
+SHA1-Digest: AwYIjAsV216hGZwbxsFUzbXKfLM=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_right_enabled_pressed.pn
+ g
+SHA1-Digest: Hqvy76f2v2Bm6R1Yjz5A/98hrzQ=
+
+Name: res/drawable-xhdpi/action_bar_glyph_rotate.png
+SHA1-Digest: NzU6P4u1AlPAQeEK4w7bploMVUQ=
+
+Name: res/drawable-hdpi/ic_action_overflow.png
+SHA1-Digest: cl6Sxw+HgARGI8fyKAodIwP8Wf8=
+
+Name: res/drawable-xhdpi/input_middle_pressed.9.png
+SHA1-Digest: 1YceZ0L3R/tvVmdHB2JpG42UPc0=
+
+Name: res/drawable-hdpi/tab_bar_glyph_popular.png
+SHA1-Digest: PkZ7qT6ME3cS/ttfYrzVXvm566I=
+
+Name: org/codehaus/jackson/impl/VERSION.txt
+SHA1-Digest: yM3Crk4/NAM4e4L8QfsvaFgbDEI=
+
+Name: res/drawable-xhdpi/comment_bg_tile_horizontal.png
+SHA1-Digest: Xmk+0HtsCyt/k64XdNG3BkzRE50=
+
+Name: assets/filters/hefe/map.png
+SHA1-Digest: 7v9eFYeCbWvM3Hg98kjKrfXKIVQ=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal.pn
+ g
+SHA1-Digest: uD79Qn220FnS/rRqR4ZZ3c++Jm4=
+
+Name: res/drawable-xhdpi/camera_shoot_buttonbar_side.png
+SHA1-Digest: jvxHHFHzOmk72x/HxLOuNyHUZ/g=
+
+Name: res/drawable-hdpi/action_bar_dark_right_button_enabled.9.png
+SHA1-Digest: QtmBOTPYtfebhQ3+0CfmPy3RLEI=
+
+Name: res/layout/layout_landing.xml
+SHA1-Digest: Bf3ePCvD12PdL7hlIRINBNYWTiw=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal0.p
+ ng
+SHA1-Digest: jKvTK2ChXlJrcmHyY+rJyEjF278=
+
+Name: res/drawable-mdpi/tab_bar_camera_button_bg_tile_horizontal_enabl
+ ed_pressed.png
+SHA1-Digest: 3DHL679RLEIGhgLl2eEov8wmfEc=
+
+Name: res/drawable-xhdpi/camera_crop_handle_default_pressed.png
+SHA1-Digest: ZNDI8VYgl3fuMOmB8qz/x19wJI0=
+
+Name: res/layout/layout_activity_main_tabs.xml
+SHA1-Digest: loqNGL42X0cbCJzTYYzihARjKnY=
+
+Name: assets/static_images/1.png
+SHA1-Digest: jXapRZh1C/a9Yk8HlvGAr7NtZjk=
+
+Name: res/layout/row_gridview_loose.xml
+SHA1-Digest: VdjFnXOqbPRCxbf6XvkBoKItuEc=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_right_enabled_pressed.p
+ ng
+SHA1-Digest: N6YKQWksL9O6hmBDvq/nZLa9mP4=
+
+Name: res/drawable-xhdpi/action_bar_dark_left_button_enabled_pressed.9
+ .png
+SHA1-Digest: AdyN2nB5HHMm3WFq8OGD5WqznnI=
+
+Name: res/drawable-mdpi/comment_glyph_remove_confirm.png
+SHA1-Digest: sLBkRoavjE0r+Io5g+eu4olHbuo=
+
+Name: res/drawable-mdpi/btn_camera_shutter_holo.png
+SHA1-Digest: NlH8BVN+JmlL95SZQbIfd3vC+aI=
+
+Name: res/drawable-hdpi/input_middle_pressed.9.png
+SHA1-Digest: 2l1yDRNq53LVNuYaDNFQwVqRzgI=
+
+Name: res/drawable-mdpi/action_bar_glyph_refresh.png
+SHA1-Digest: u8m+Xq1Palp2q8jdZIEg9ji4jQY=
+
+Name: res/drawable-xhdpi/camera_shoot_buttonbar_button_default.png
+SHA1-Digest: Pz8gJB1ayzWI/5sPQG5nQnRHmus=
+
+Name: res/drawable-hdpi/camera_shoot_buttonbar_side.png
+SHA1-Digest: 11gX/dWpds4kchB6XUwDzbj1L5Y=
+
+Name: res/drawable-hdpi-v8/notification_icon.png
+SHA1-Digest: G76EmNLxOC+/rXYWZ+x2gH2Skm8=
+
+Name: assets/filters/hudson/blowout.pkm
+SHA1-Digest: Em2CAldCvbESprC+xU6xRvoT4r4=
+
+Name: res/drawable-xhdpi/tab_bar_button_right_enabled.png
+SHA1-Digest: zAsKkt9hxKwMqu7N2GhhKscAUEY=
+
+Name: assets/filters/shared/metal_texture.pkm
+SHA1-Digest: Li7xTKhhd0bejCG8QrCZ4WMTJ68=
+
+Name: res/layout/tab_bar_button_popular.xml
+SHA1-Digest: koHcaNUq/McOtizYx6PQanZNan0=
+
+Name: res/drawable-mdpi/filter_icon_lo_fi.png
+SHA1-Digest: KdSUEgciUl7KSqimmyLgkQ+CPWs=
+
+Name: res/drawable-xhdpi/input_standalone_pressed.9.png
+SHA1-Digest: d0OIWMyZtcOFwIbbg14Ti5GMYVc=
+
+Name: assets/static_images/5.png
+SHA1-Digest: 08r0l/oFmAfIH+j/xmyKhsP1Uyw=
+
+Name: res/drawable-xhdpi/ic_focus_focusing.9.png
+SHA1-Digest: AmtlvQFAOKIjOP/0WDxB/EGcV+U=
+
+Name: res/drawable-mdpi/action_bar_glyph_edit.png
+SHA1-Digest: Ojn1hjyFefCSAkXT82m/XJ24M1U=
+
+Name: res/drawable-xhdpi/camera_crop_button_accept_default.9.png
+SHA1-Digest: q9Y6pY9S+EP9K4jRlGqU94saqH8=
+
+Name: res/drawable-hdpi/camera_edit_filter_sutro_default.png
+SHA1-Digest: ZEABQ+PRrwVVpm8lDBFX3wQfmfY=
+
+Name: res/drawable-xhdpi/camera_edit_tiltshift_glyph_circle.png
+SHA1-Digest: rAZSVdup2uIf4qUDfvr6KI7zHG8=
+
+Name: res/drawable-hdpi/action_bar_glyph_flash_off.png
+SHA1-Digest: dCTMgJ8UNFm5Plvkkf4607brfas=
+
+Name: assets/static_images/3.png
+SHA1-Digest: l0KSIMLEH82ZqUIDSnyksu9A5lU=
+
+Name: res/drawable-hdpi/camera_edit_filter_walden_default.png
+SHA1-Digest: GJQlu9Gv1ORO7OViLhJPcVOwqGE=
+
+Name: res/drawable/profile_header_scoreboard_bg.xml
+SHA1-Digest: kWUj0Y/FlK3ZdXO6QhqrRnJgbFg=
+
+Name: res/drawable-mdpi-v8/notification_icon.png
+SHA1-Digest: akLSPMLa6ufcapU2XdTg+re/7Wk=
+
+Name: res/drawable-xhdpi/button_large_gray_pressed.9.png
+SHA1-Digest: Azh24tBLMfUHdQD1PYzz8Y00J4Q=
+
+Name: res/drawable-xhdpi/camera_edit_filter_lofi_default.png
+SHA1-Digest: ajv/BA1UIVorqpD7sgBeLjT2ZDo=
+
+Name: res/drawable-xhdpi/action_bar_glyph_frame_on.png
+SHA1-Digest: 1Go4EM+9EoNykAZh85tBCOwdmtQ=
+
+Name: res/drawable-xhdpi/ic_clear_search_api_disabled_holo_light.png
+SHA1-Digest: UTzyvWsXOq8h61wuNZzbaIw/Iu0=
+
+Name: res/drawable-hdpi/profile_header_scoreboard_left.png
+SHA1-Digest: rMK86nzGvVBpBYr5d97iFKzts74=
+
+Name: assets/filters/shared/overlay_map.png
+SHA1-Digest: laYnX8Ok2Vt+WLKj7/8BSZJu77w=
+
+Name: res/drawable-mdpi/action_bar_dark_left_button_enabled.9.png
+SHA1-Digest: sQgbeBywtf16f5SHKtGoaNI1mUA=
+
+Name: res/drawable-mdpi/icon.png
+SHA1-Digest: 1g+/lDsayDLxJ/Ds4lnG8MsFbJo=
+
+Name: res/drawable-mdpi/action_bar_left.png
+SHA1-Digest: 1AoWke2p5hBYnY+9/KAB0z1Gpmw=
+
+Name: res/drawable-mdpi/tab_bar_button_bg_tile_horizontal_selected_pre
+ ssed.png
+SHA1-Digest: ruXxNerA/oqh/fvDUwmu71ZFUmI=
+
+Name: res/drawable-xhdpi/button_large_green_disabled.9.png
+SHA1-Digest: z+RnLSLxlJG9xLuNhZ+fwkIjVG0=
+
+Name: res/drawable-mdpi/action_bar_glyph_switch_camera.png
+SHA1-Digest: 0ac2nX+fmGRpao3aFs9X6OBgONk=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_bg_tile_horizontal_enabl
+ ed_pressed.png
+SHA1-Digest: pJ28S+6YcyLUVZAGy1xd3Y4Soog=
+
+Name: res/drawable-hdpi/camera_edit_filter_nashville_selected.png
+SHA1-Digest: cTGu55tiaw+NlWzSfdG4mm6nxw0=
+
+Name: res/drawable-mdpi/tab_bar_button_left_enabled_pressed.png
+SHA1-Digest: yehSexzQ4FtKBZ9Iv5ZgIPR1FF8=
+
+Name: res/drawable-mdpi/profile_header_avatar_overlay.png
+SHA1-Digest: bCiP3bcXyWOqQRCy3JIbj7ucJMs=
+
+Name: res/drawable-hdpi/camera_edit_filter_normal_selected.png
+SHA1-Digest: pR0xWRzn1LVZYekMh/KNm/80mrY=
+
+Name: assets/filters/1977/map.png
+SHA1-Digest: tKHV0cMVxXcdDq0aXZi7bbxBwSM=
+
+Name: res/layout/fragment_news.xml
+SHA1-Digest: 7VMXzHj6Xq3XPrOduvlFLv9aPUs=
+
+Name: res/drawable-hdpi/camera_edit_tiltshift_glyph_circle.png
+SHA1-Digest: V/CgaHuZEaaWcXtu37kBpNH90Jo=
+
+Name: res/drawable-xhdpi/textfield_search_default_holo_dark.9.png
+SHA1-Digest: WXRuwVW48NEz84Xwfbyux3QcFNw=
+
+Name: res/drawable-mdpi/camera_edit_filter_walden_default.png
+SHA1-Digest: ZENmA9hvhfMcekWPPsNn/d4jqic=
+
+Name: res/layout/layout_gridview.xml
+SHA1-Digest: h35Cv8qcJma2gqnbUmZj8xckkow=
+
+Name: res/drawable-xhdpi/action_bar_dark_right_green_button_enabled.9.
+ png
+SHA1-Digest: /AktWcVL0ve9Xok8z24yWaY0aZg=
+
+Name: assets/filters/sutro/metal.pkm
+SHA1-Digest: Yn1qhlGGHU7WF5Az9h1F/YsI05Q=
+
+Name: res/layout/alert_dialog.xml
+SHA1-Digest: 3/LVk1dBYGyzrrVGFh//lsgn4AU=
+
+Name: assets/static_images/0.png
+SHA1-Digest: AgAzqTBRXHr8Lnms6BDJ4e/ig10=
+
+Name: res/drawable-hdpi/tab_bar_button_right_selected.png
+SHA1-Digest: C2mxXGSJ7JdstCWVVdhRSvSoZeg=
+
+Name: res/drawable-hdpi/location_poweredby.png
+SHA1-Digest: JQJHrtRWG4owyFvKlmAqE6pBzGI=
+
+Name: res/drawable-mdpi/action_bar_bg_tile_horizontal.png
+SHA1-Digest: uGFVVGOFKtnRpNGfvZ+rQMQorGE=
+
+Name: res/drawable-xhdpi/comment_submit_default_background.9.png
+SHA1-Digest: ZQRED9tO4wyhR19YFfyRAZPGb5o=
+
+Name: res/layout/action_bar_overflow.xml
+SHA1-Digest: Di0xwtGfFtOl5VFgoBKa6MOQzjs=
+
+Name: res/drawable-xhdpi/profile_header_scoreboard_left.png
+SHA1-Digest: wS7E96/lqg8RERI88wOXi5886s4=
+
+Name: res/drawable-hdpi/profile_follow_bg.9.png
+SHA1-Digest: b7jHJ/ReZl3s+xlfSwJTjI/nKLM=
+
+Name: res/drawable-mdpi/camera_edit_filter_xpro_selected.png
+SHA1-Digest: Dk9vuh6TShEr7dtLj+b4ZgTOhE4=
+
+Name: res/drawable-xhdpi/camera_edit_filter_valencia_selected.png
+SHA1-Digest: E250S1L5ybZd0v4nTCvPB13FHwU=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal4.p
+ ng
+SHA1-Digest: mAVa7slG2TT9NnEEVM+6C30QXzY=
+
+Name: res/layout/row_comment.xml
+SHA1-Digest: 3oGLscyR80qJFQK/cgBhCEww8DY=
+
+Name: res/drawable-xhdpi/camera_edit_filter_lofi_selected.png
+SHA1-Digest: VzmhWGyCneOdUvF+augMBf+lP+A=
+
+Name: res/drawable-mdpi/camera_crop_handle_default.png
+SHA1-Digest: 24L1SgDIYcezlr7TujpzDvxN0+c=
+
+Name: res/drawable-hdpi/filter_icon_sierra.png
+SHA1-Digest: Bc0WhDx04Jpw61aU3Ut9Y4FyGa4=
+
+Name: res/drawable-mdpi/button_large_blue.9.png
+SHA1-Digest: JdBqUGpo7HssoN3LBMlk1okGGSM=
+
+Name: res/drawable-hdpi/filter_icon_normal.png
+SHA1-Digest: 1q2bShxOC4KIHLgkcVn229nmAKo=
+
+Name: res/drawable-xhdpi/button_large_green_pressed.9.png
+SHA1-Digest: rjr3q+OGI7qQ1HPnYPYK4oIIXXA=
+
+Name: assets/filters/brannan/screen_map.png
+SHA1-Digest: gkzpmv4q4dcBeIj9Ipaw3lKKN0Q=
+
+Name: res/drawable-xhdpi/camera_edit_filter_nofilter_default.png
+SHA1-Digest: UaedpAwVnigOA/1GJ5WWUfKsAPs=
+
+Name: res/layout/fragment_edit_sharing_settings.xml
+SHA1-Digest: 69vie0xnLvHABBYinWQTy07PHNk=
+
+Name: res/layout/overlay_tiltshift.xml
+SHA1-Digest: fubS46ekF/OHgqTkKwIHh/5tVhI=
+
+Name: res/drawable-mdpi/profile_anonymous_user.jpg
+SHA1-Digest: 4wydZTt5oz3amBPRMiZNXvG9tLE=
+
+Name: res/drawable-mdpi/camera_crop_width.png
+SHA1-Digest: c1x8eaqRNDHmIHBQRte8eFAmLhs=
+
+Name: res/xml/find_friends.xml
+SHA1-Digest: zAH42dLZ+aLzVpsc8a+Of/QtVsY=
+
+Name: res/drawable-mdpi/filter_icon_brannan.png
+SHA1-Digest: ulF3Qgo0sAQeD0x/Pe3WLWmpj3o=
+
+Name: res/drawable-xhdpi/camera_edit_filter_walden_selected.png
+SHA1-Digest: T0Ts6hfXxsZ2xHizqs8ogexHI20=
+
+Name: res/drawable-xhdpi/tab_bar_camera_button_bg_tile_horizontal_enab
+ led.png
+SHA1-Digest: EpYffwiwxrbYUqPukLIAaJMMQ3w=
+
+Name: res/drawable-xhdpi/camera_edit_filter_nashville_selected.png
+SHA1-Digest: 6J3FP8cKn2JTjF83ILTWWHXliGg=
+
+Name: res/drawable-xhdpi/camera_edit_filter_normal_default.png
+SHA1-Digest: UaedpAwVnigOA/1GJ5WWUfKsAPs=
+
+Name: res/drawable-xhdpi/stream_photo_location.png
+SHA1-Digest: 0/Rp5UaLUCp1oLRmtEvOfr2aNEI=
+
+Name: assets/filters/earlybird/blowout_map.png
+SHA1-Digest: l8CVpsbyIBcNH+qZHlZZ/y3NAVQ=
+
+Name: res/drawable-hdpi/stream_photo_header_glyph_location_undefined.p
+ ng
+SHA1-Digest: LqTpOsTTDlihL7VHoVXCGZRLO2Q=
+
+Name: res/drawable-mdpi/tab_bar_button_bg_tile_horizontal_selected.png
+SHA1-Digest: OCrXSMdGFYlfGKd3IEtoJN8GDR8=
+
+Name: assets/static_images/27.png
+SHA1-Digest: dsTBAF7Hwy6TbEq4TRh8DQLh3lQ=
+
+Name: res/layout/activity_signed_out.xml
+SHA1-Digest: 3Qa7WxQQaWceKFKHEMy2U/zXAa0=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_comment_default.p
+ ng
+SHA1-Digest: vviEblzNyJe41vSgLg+JQtFk1r8=
+
+Name: res/drawable-mdpi/camera_edit_filter_nashville_selected.png
+SHA1-Digest: TjpI9KNKzHAja3F+3tVnYRCwN1w=
+
+Name: res/drawable-xhdpi/stream_photo_activity_button_like_default.png
+SHA1-Digest: CdHzjaoVDtMWGtYHOwb8luJkw04=
+
+Name: res/drawable-xhdpi/input_bottom.xml
+SHA1-Digest: qGSaoIt9OambVQx9KesceSP+5SE=
+
+Name: res/drawable-hdpi/tab_bar_glyph_profile.png
+SHA1-Digest: Y6F2uajDl0EoRvTD/KNqpL/VHYY=
+
+Name: res/drawable-mdpi/filter_icon_1977.png
+SHA1-Digest: 2AvMrK8lzB9rnIbmWUY1EBjMIeQ=
+
+Name: res/drawable-xhdpi/camera_edit_tiltshift_glyph_reset.png
+SHA1-Digest: 0OhIJrpW7RKm4+OVH11+v0nGgSs=
+
+Name: res/drawable-hdpi/button_small_green_pressed.9.png
+SHA1-Digest: qB4i5uBAmK3mOglku5x1z/1rV+4=
+
+Name: res/drawable-hdpi/tab_bar_button_bg_tile_horizontal_enabled_pres
+ sed.png
+SHA1-Digest: uzxjAiT+u3DnPcFG8uICY8rdQE4=
+
+Name: res/layout/activity_in_tab.xml
+SHA1-Digest: pAy9LwLjpym13cCkco+wVxRpocw=
+
+Name: res/drawable-xhdpi/camera_edit_filter_1977_selected.png
+SHA1-Digest: 17hRYNzZkAKwi50/Ya5MH31Tsjs=
+
+Name: res/drawable-xhdpi/button_small_blue.9.png
+SHA1-Digest: 0sZPCmkj+cA+nUHEf+mAEF3+2nI=
+
+Name: res/drawable-hdpi/action_bar_glyph_done_default.png
+SHA1-Digest: cZHv77n/YbJ0wGNZ3QfLF4DzhIc=
+
+Name: res/drawable-xhdpi/list_checkbox_unchecked_default.png
+SHA1-Digest: poJUzEx5M7leU2qVCn4yvIrwQBs=
+
+Name: res/drawable-hdpi/button_small_red.9.png
+SHA1-Digest: oDN1K8mBb9T7jHh3sTQCEYmgGFg=
+
+Name: res/layout/action_bar_nearby_venues.xml
+SHA1-Digest: yj7K4NzhYeXD+M7mDgYwo/IkwXk=
+
+Name: res/drawable-mdpi/input_bottom_pressed.9.png
+SHA1-Digest: qvn70g2mPfVICzpTik+LEll6/No=
+
+Name: assets/filters/toaster/overlay_map.png
+SHA1-Digest: 2v39Xk3stpW+0IIieZd0WjvWwLo=
+
+Name: res/drawable-hdpi/action_bar_glyph_flash_auto.png
+SHA1-Digest: iEzK+LyC4viX7fwXc8/noUPL1uM=
+
+Name: resources.arsc
+SHA1-Digest: RcSIG+OxS94bMvmVs8k/129HQs4=
+
+Name: assets/static_images/20.png
+SHA1-Digest: K/UqlJNYOB5uy5Whg4n+YMuQ4KY=
+
+Name: res/drawable-mdpi/filter_icon_walden.png
+SHA1-Digest: qOuNfBxIER6SBccO2AsgUvwKVas=
+
+Name: res/drawable-xhdpi/stream_photo_timestamp.png
+SHA1-Digest: fy9XOU0w+P/2WSWnTUxohKYnZsc=
+
+Name: res/drawable-mdpi/camera_edit_filter_1977_selected.png
+SHA1-Digest: cIMKLzaQ0MXfB5ANxiQdmgkMUZg=
+
+Name: res/drawable-hdpi/stream_photo_actions_button_more_default_press
+ ed.png
+SHA1-Digest: mgIVrJUz0SyA/bNDN5pXiJSUI2c=
+
+Name: res/drawable-mdpi/tab_bar_glyph_camera.png
+SHA1-Digest: Rt/1yd7OJZ31hqIdz3B0bS6KZkQ=
+
+Name: res/drawable-hdpi/filter_icon_hefe.png
+SHA1-Digest: kfNNt97hVx4OGOve9QbBm54U/xY=
+
+Name: res/drawable-hdpi/tab_bar_button_bg_tile_horizontal_selected_pre
+ ssed.png
+SHA1-Digest: quIekAgRTT75lCN640Ca/wVLVo4=
+
+Name: res/drawable-mdpi/camera_edit_filter_valencia_default.png
+SHA1-Digest: QYtiFHoKDzDMmybKxFxFtO2aorU=
+
+Name: res/drawable-hdpi/camera_edit_filter_sutro_selected.png
+SHA1-Digest: 1mMEwCY9mlXZi2LsFE78dTCKTMg=
+
+Name: res/drawable-xhdpi/action_bar_glyph_flash_auto.png
+SHA1-Digest: HTZMf/lCPmDRh8urE/uI1iPgf98=
+
+Name: res/drawable-mdpi/stream_photo_activity_button_liked_default_pre
+ ssed.png
+SHA1-Digest: S+dC7Hhb30bhj26g3pw0PBV1AKQ=
+
+Name: res/drawable-hdpi/button_toggle_selected.9.png
+SHA1-Digest: gchmIjlPjakgMSUMYWsIhi4GI/Q=
+
+Name: res/drawable-xhdpi/action_bar_glyph_refresh.png
+SHA1-Digest: kLCg7xMrhWATd+IzCHMR05E9Pbk=
+
+Name: res/drawable-xhdpi/ic_action_overflow.png
+SHA1-Digest: FhIpXHFCBAr/n572e+2rAbNpR7I=
+
+Name: res/drawable-mdpi/camera_edit_filter_toaster_selected.png
+SHA1-Digest: v70/2Z5C/lxcD7m4CiJ+vmuOfYg=
+
+Name: res/drawable-mdpi/camera_edit_filter_earlybird_selected.png
+SHA1-Digest: FFb0AMPgij8Lp1PcEYdraAF7kYQ=
+
+Name: res/drawable-xhdpi/camera_edit_filter_earlybird_selected.png
+SHA1-Digest: kQVBmtxbOgCApxZ4lJLKOYm6Hsg=
+
+Name: res/drawable-xhdpi/camera_edit_filter_valencia_default.png
+SHA1-Digest: +Dlc284itGkFMrGu3akiQnBcs1w=
+
+Name: res/drawable-hdpi/camera_edit_filter_hudson_default.png
+SHA1-Digest: mIF6IPaWPtWNOhtYHut+HZ5/dA0=
+
+Name: res/drawable-mdpi/stream_photo_activity_glyph_comments.png
+SHA1-Digest: CPGofIl90W1xHSZoaaQ+siwc9Zc=
+
+Name: res/drawable-xhdpi/action_bar_left.png
+SHA1-Digest: jBSXoXu2CaWXYarFmtAJmD2DsfU=
+
+Name: res/layout/fragment_toolbar_signed_out.xml
+SHA1-Digest: eLySKGjdii5q4v6LOMjZ0aymqEU=
+
+Name: res/drawable-xhdpi/dialog_background.9.png
+SHA1-Digest: XcQT/OU8nxppd94WMI5va9QIews=
+
+Name: assets/filters/nashville/border.png
+SHA1-Digest: SuFrTBtajusR2rHgh+CFYLIFHN4=
+
+Name: res/drawable-xhdpi/tab_bar_button_left_selected_pressed.png
+SHA1-Digest: mlQ/xlm5O3wszQKF9JrgB6qbnrs=
+
+Name: res/drawable-hdpi/filter_icon_lo_fi.png
+SHA1-Digest: BtVPOsdoxA62ELQOoFrZ85O07gU=
+
+Name: res/drawable-hdpi/button_toggle_default_pressed.9.png
+SHA1-Digest: gOC/ak52CTr8hwUuMgA+7GR6Vus=
+
+Name: res/drawable/button_small_blue_bg.xml
+SHA1-Digest: CpMTYcYWRChDvFdyUfFDJnWTKOQ=
+
+Name: res/drawable-mdpi/camera_edit_filter_hudson_selected.png
+SHA1-Digest: 9IZSFzXlr3VdnCD0ss2iEXsac6w=
+
+Name: res/drawable-xhdpi/notification_toast_comments.png
+SHA1-Digest: V6PhRWWexyRpetiuyaNvsI8QtQc=
+
+Name: res/drawable-hdpi/camera_edit_filter_1977_selected.png
+SHA1-Digest: 2w9QpucgXJcVkySle3L6zr9Cfvs=
+
+Name: res/drawable-xhdpi/input_standalone_default.9.png
+SHA1-Digest: DnPi4ipHNA0u5nygLYXW/8e48qs=
+
+Name: res/drawable-xhdpi/action_bar_glyph_refresh_spinner.png
+SHA1-Digest: CncbFUleamdcpgsepQUGPJU9Fp8=
+
+Name: res/drawable-hdpi/button_large_green_disabled.9.png
+SHA1-Digest: Wqu3ayQ9RO2v7YvsVLGVC9tOg2I=
+
+Name: res/drawable-mdpi/camera_edit_filter_1977_default.png
+SHA1-Digest: D1oap1mp2A6kz4xnhCo9RAnyknk=
+
+Name: res/drawable-mdpi/camera_edit_filter_sierra_selected.png
+SHA1-Digest: oAiCcnjVTAKIjXZLqBAjHROsRgA=
+
+Name: res/drawable-xhdpi/action_bar_right_button_enabled.9.png
+SHA1-Digest: mF58y+9mQOuTRkbIxkScQJymS8Y=
+
+Name: res/drawable-hdpi/button_small_blue_pressed.9.png
+SHA1-Digest: seznCKc6W4SPgHa2kRWN8ZT7uAw=
+
+Name: res/drawable-hdpi/ic_clear_search_api_disabled_holo_light.png
+SHA1-Digest: qqp8zIaefWz8rJ9YnzxAPjg8Mbg=
+
+Name: res/drawable/camera_edit_filter_background.xml
+SHA1-Digest: T+Rj7faMBdQUKD6ynj5fo/EvomM=
+
+Name: res/drawable-xhdpi/tab_bar_button_right_enabled_pressed.png
+SHA1-Digest: oUU9Ng+YhY9oc8RKNE1JSq+0H4s=
+
+Name: res/drawable-mdpi/ic_clear_search_api_disabled_holo_light.png
+SHA1-Digest: wCxaEjecL1hHnkXFfguOJlH5fmc=
+
+Name: res/drawable-mdpi/tab_bar_button_left_selected_pressed.png
+SHA1-Digest: P+5H+3k1BTbE9zW+uALxpdV6oqo=
+
+Name: assets/static_images/19.png
+SHA1-Digest: RBTpWzX2zCmD8QthiDnRN4lup3c=
+
+Name: res/drawable-mdpi/action_bar_glyph_refresh_spinner_dark.png
+SHA1-Digest: 0F4qz5lPdIS6jihz9bxKpNA91/U=
+
+Name: res/drawable-xhdpi/action_bar_dark_right.png
+SHA1-Digest: 8j3vu7785I40w6j8Hmpi9nZ8XzQ=
+
+Name: res/drawable-xhdpi/camera_edit_filter_kelvin_selected.png
+SHA1-Digest: bsYEM0QltrjxWJNj7VXaa2fSSsU=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_like_default.png
+SHA1-Digest: o50cDDXuIylXhd5xgEVfpJxFQXE=
+
+Name: res/drawable-hdpi/camera_shoot_buttonbar_button_default_pressed.
+ png
+SHA1-Digest: azyRe+YQf0LbOt8KsyjySWO4M2c=
+
+Name: assets/filters/inkwell/map.png
+SHA1-Digest: 40bmJwpzOausI2Gnz4+lRabm2LY=
+
+Name: res/drawable-mdpi/camera_crop_handle_default_pressed.png
+SHA1-Digest: ptLwJ6FooPtOTUo+vIlEklnvGho=
+
+Name: res/drawable-mdpi/stream_photo_activity_glyph_likes.png
+SHA1-Digest: sFc2Qb67G65o/yyEMv7VC8oYyd8=
+
+Name: res/layout/action_bar_comment_thread.xml
+SHA1-Digest: 5ynl9MlXXWGzM4z2HZRllRal6yc=
+
+Name: assets/filters/sierra/map.png
+SHA1-Digest: 1SnjUHCVY48vE7rfhWiPjMgjnPo=
+
+Name: res/drawable-xhdpi/camera_edit_filter_walden_default.png
+SHA1-Digest: cm+Y7KQUWb3XoncPafyZa7fMg80=
+
+Name: res/drawable-hdpi/tab_bar_camera_button_right_enabled.png
+SHA1-Digest: ZodXicKdcWj5OqbjGqEU1GPvAS0=
+
+Name: res/drawable/action_bar_glyph_frame.xml
+SHA1-Digest: SF9GmNmS+xFxfIM7hTX8ZEk5nBI=
+
+Name: res/drawable-xhdpi/notification_toast_bg.9.png
+SHA1-Digest: DRUtLSStUPk2I4LTyKmrTUMyp/Y=
+
+Name: res/drawable-xhdpi/action_bar_glyph_tiltshift_bar.png
+SHA1-Digest: 25FYhpOVlFMQMyBjNADsNQn2sHk=
+
+Name: res/drawable-xhdpi/action_bar_glyph_pressed_overlay.png
+SHA1-Digest: hZrnICZzlTe5dapHRBSeAKbiiMs=
+
+Name: assets/filters/shared/noop.png
+SHA1-Digest: GH5CzoUn7WEzKgixir6HXlJchpU=
+
+Name: res/layout/row_map_header.xml
+SHA1-Digest: kUZTbYi7eaoCvUYWy9WFhL8NTkw=
+
+Name: assets/static_images/13.png
+SHA1-Digest: Q68vZ0hrvFfxIIYw+ZrooAivOdI=
+
+Name: res/drawable-ldpi/doubletap_heart.png
+SHA1-Digest: 3uwsiHExJHlIQIB7KflkgPhDKrw=
+
+Name: res/drawable-xhdpi/textfield_search_default_holo_light.9.png
+SHA1-Digest: B3u/NUESQeVChG8EEgyGVuMiHH0=
+
+Name: res/drawable-xhdpi/camera_edit_tiltshift_glyph_bar.png
+SHA1-Digest: 1EdIbTZoI/GAa93a72gX7G2wTt8=
+
+Name: res/drawable-xhdpi/camera_edit_filter_rise_default.png
+SHA1-Digest: 3HEOvD0OiiLhZyvnchHmf7+kStc=
+
+Name: res/layout/row_feed_photo_profile_header.xml
+SHA1-Digest: aIUj7IJqhPPNv8ByM53fk/xX4ck=
+
+Name: assets/filters/lord_kelvin/border.png
+SHA1-Digest: 7mHcQAMNATRJuCMdJFtiAqfAzX8=
+
+Name: res/drawable-hdpi/camera_edit_filter_toaster_selected.png
+SHA1-Digest: BJa+9glj4RZs+PrtoKEugah2ElM=
+
+Name: res/drawable-mdpi/filter_icon_earlybird.png
+SHA1-Digest: 2qZPYyXtOgEyt4RSDqlq3f6SLT4=
+
+Name: res/layout/action_bar_follow_all.xml
+SHA1-Digest: pjn5PTXkQiEgkKDJVQRvp8eOh4I=
+
+Name: res/layout/layout_listview_progressbar.xml
+SHA1-Digest: 2C9vVVoz4OnvoV0KJFsol65/Fyg=
+
+Name: res/drawable-mdpi/filter_icon_x_pro2.png
+SHA1-Digest: x63qmwIIrDlHltiFI8O3PgkH8jY=
+
+Name: res/drawable-xhdpi/tab_bar_button_right_selected_pressed.png
+SHA1-Digest: xGCoKPm5Tf4SYtY/ituTUm5yauQ=
+
+Name: res/drawable-mdpi/comment_glyph_remove.png
+SHA1-Digest: UXvmwmV5PolFzxhvzePtS4CJjGg=
+
+Name: res/drawable-xhdpi/upload_progress_progress_repeat_horizontal2.p
+ ng
+SHA1-Digest: ZZsVpT8jfdggAVFTlhA84L3hNec=
+
+Name: res/drawable-hdpi/stream_photo_activity_button_liked_default.png
+SHA1-Digest: I+o25GM4isKEnzUM3SGGGIw+/h8=
+
+Name: res/drawable-mdpi/camera_glyph_browse.png
+SHA1-Digest: vk4WamgD2RvmiapSiKqM/Z7L3sc=
+
+Name: res/drawable-hdpi/filter_picker_tray.png
+SHA1-Digest: jPOgP965sH/fh5eOYCsXrJ+tDBI=
+
+Name: res/drawable-hdpi/stream_photo_header_glyph_location.png
+SHA1-Digest: 7X1CDcplJozmG4HB6KY7yVXjN5s=
+
+Name: res/drawable-xhdpi/action_bar_glyph_refresh_pressed.png
+SHA1-Digest: Yhf/8tZC8Bq8wxI7RaO9K8d0YW4=
+
