@@ -1,4 +1,5 @@
 pub mod blur;
+pub mod camera;
 pub mod filters;
 pub mod frame;
 pub mod glsl;
@@ -8,4 +9,4 @@ pub mod tools;
 
 pub use filters::FilterId;
 pub use frame::Frame;
-pub use pipeline::{Settings, TiltMode, TintColor, render};
+pub use pipeline::{Media, Settings, TiltMode, TintColor, render};

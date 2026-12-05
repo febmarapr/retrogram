@@ -73,10 +73,6 @@ fn collect_pngs(root: &Path, dir: &Path, out: &mut Vec<(String, PathBuf)>) -> Re
     for entry in std::fs::read_dir(dir).with_context(|| format!("reading {}", dir.display()))? {
         let path = entry?.path();
         if path.is_dir() {
-            // Video-only filters are extracted for reference but not used by the photo editor.
-            if path.file_name().is_some_and(|n| n == "video") {
-                continue;
-            }
             collect_pngs(root, &path, out)?;
         } else if path
             .extension()

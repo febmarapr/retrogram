@@ -2,9 +2,14 @@
 //! (crop/rotate), so in the app it runs first. The tool passes then work on its output in
 //! `staticTexCoord`, and the tilt-shift blur is applied to the "filtered master texture".
 //!
-//! Lux → Filter (strength) → Sharpen/Highlights/Shadows → Structure → Basic adjust → Tilt shift → Border
+//! [Camera: capture resolution + sensor noise] → Lux → Filter (strength) → Sharpen/Highlights/Shadows
+//! → Structure → Basic adjust → Tilt shift → Border
+//!
+//! Camera stabilization is stateful across video frames, so it runs before `render`
+//! (see [`super::camera::Stabilizer`]).
 
 use super::blur::{TiltShape, tilt_shift_pass};
+use super::camera::{self, CameraSettings};
 use super::filters::{self, FilterId};
 use super::frame::Frame;
 use super::lut::Lut;
@@ -104,6 +109,9 @@ pub struct Settings {
     pub tilt_size: f32,
     /// Linear tilt-shift band angle in degrees.
     pub tilt_angle: f32,
+
+    /// Misc: old-iPhone camera emulation, applied before everything else.
+    pub camera: CameraSettings,
 }
 
 impl Default for Settings {
@@ -131,6 +139,7 @@ impl Default for Settings {
             tilt_origin: (0.5, 0.5),
             tilt_size: 30.0,
             tilt_angle: 0.0,
+            camera: CameraSettings::default(),
         }
     }
 }
@@ -142,6 +151,7 @@ impl Settings {
             filter: self.filter,
             strength: self.strength,
             border: self.border,
+            camera: self.camera.clone(),
             ..Settings::default()
         }
     }
@@ -196,15 +206,51 @@ impl Default for Generated {
     }
 }
 
-pub fn render(src: &Frame, st: &Settings, assets: &Assets, generated: &Generated) -> Result<Frame> {
+/// What is being rendered. Video frames use the shaders' `VIDEO_MODE` path, and the frame
+/// index re-seeds the camera grain so it moves like real sensor noise.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Media {
+    Photo,
+    Video { frame: u64 },
+}
+
+impl Media {
+    pub fn is_video(self) -> bool {
+        matches!(self, Media::Video { .. })
+    }
+}
+
+/// Render a photo or one video frame.
+pub fn render(
+    src: &Frame,
+    st: &Settings,
+    assets: &Assets,
+    generated: &Generated,
+    media: Media,
+) -> Result<Frame> {
     let eps = tools::TOOL_ON_EPSILON * 100.0;
+    let video = media.is_video();
     let mut f = Cow::Borrowed(src);
+
+    if st.camera.device.is_some() {
+        let seed = match media {
+            Media::Photo => 0x5EED,
+            Media::Video { frame } => frame.wrapping_mul(0x9E37_79B9) ^ 0xF00D,
+        };
+        f = Cow::Owned(camera::sensor(&f, &st.camera, video, seed));
+    }
 
     if st.lux > eps {
         f = Cow::Owned(tools::lux(&f, st.lux / 100.0));
     }
 
-    f = Cow::Owned(filters::apply(st.filter, assets, &f, st.strength / 100.0)?);
+    f = Cow::Owned(filters::apply(
+        st.filter,
+        assets,
+        &f,
+        st.strength / 100.0,
+        video,
+    )?);
 
     let lum = st.lum_params();
     if !lum.is_identity() {
