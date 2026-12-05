@@ -7,7 +7,7 @@ use anyhow::Result;
 use image::{GenericImage, RgbImage};
 use retrogram::assets::Assets;
 use retrogram::engine::pipeline::Generated;
-use retrogram::engine::{Frame, Settings, TiltMode, TintColor, render};
+use retrogram::engine::{Frame, Media, Settings, TiltMode, TintColor, render};
 
 fn main() -> Result<()> {
     let mut args = std::env::args().skip(1);
@@ -148,7 +148,7 @@ fn main() -> Result<()> {
     let mut sheet = RgbImage::new(cols * tile, rows * tile);
     for (i, (name, st)) in cases.iter().enumerate() {
         let start = std::time::Instant::now();
-        let img = render(&full, st, &assets, &generated)?;
+        let img = render(&full, st, &assets, &generated, Media::Photo)?;
         println!(
             "{name:<26} {:>7.1} ms  ({}x{})",
             start.elapsed().as_secs_f32() * 1000.0,

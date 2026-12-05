@@ -6,7 +6,7 @@ use anyhow::Result;
 use image::{GenericImage, RgbImage};
 use retrogram::assets::Assets;
 use retrogram::engine::pipeline::Generated;
-use retrogram::engine::{FilterId, Frame, Settings, render};
+use retrogram::engine::{FilterId, Frame, Media, Settings, render};
 
 fn main() -> Result<()> {
     let mut args = std::env::args().skip(1);
@@ -29,7 +29,7 @@ fn main() -> Result<()> {
             filter: *id,
             ..Settings::default()
         };
-        let img = render(&src, &st, &assets, &generated)?.to_rgb_image();
+        let img = render(&src, &st, &assets, &generated, Media::Photo)?.to_rgb_image();
         sheet.copy_from(&img, (i as u32 % cols) * tile, (i as u32 / cols) * tile)?;
         println!("{:>2} {}", i, id.name());
     }

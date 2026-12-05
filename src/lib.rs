@@ -10,4 +10,6 @@
 
 pub mod assets;
 pub mod engine;
+pub mod export;
 pub mod extract;
+pub mod video;

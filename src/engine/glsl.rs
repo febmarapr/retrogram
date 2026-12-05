@@ -203,8 +203,96 @@ pub fn hsv_to_rgb(c: V3) -> V3 {
     [ch(k[0]), ch(k[1]), ch(k[2])]
 }
 
+/// Ginza's `rgbToHsl` (H, S, L in 0..1), ported verbatim including its epsilon.
+pub fn rgb_to_hsl(c: V3) -> V3 {
+    const EPS: f32 = 0.0001;
+    let [r, g, b] = c;
+    let min_v = r.min(g).min(b);
+    let max_v = r.max(g).max(b);
+    let delta = max_v - min_v;
+    let l = (max_v + min_v) * 0.5;
+    if delta < EPS {
+        return [0.0, 0.0, l];
+    }
+    let s = if l < 0.5 {
+        delta / (max_v + min_v)
+    } else {
+        delta / (2.0 - max_v - min_v)
+    };
+    let del = |v: f32| (((max_v - v) / 6.0) + (delta / 2.0)) / delta;
+    let (dr, dg, db) = (del(r), del(g), del(b));
+    // GLSL leaves H uninitialized if no branch matches; with max_v taken from r/g/b one always does.
+    let mut h = if r == max_v {
+        db - dg
+    } else if g == max_v {
+        0.3333333333333333 + dr - db
+    } else {
+        0.6666666666666666 + dg - dr
+    };
+    if h < 0.0 {
+        h += 1.0;
+    }
+    if h > 1.0 {
+        h -= 1.0;
+    }
+    [h, s, l]
+}
+
+fn hsl_hue_conversion(v1: f32, v2: f32, mut vh: f32) -> f32 {
+    if vh < 0.0 {
+        vh += 1.0;
+    }
+    if vh > 1.0 {
+        vh -= 1.0;
+    }
+    if 6.0 * vh < 1.0 {
+        return v1 + (v2 - v1) * 6.0 * vh;
+    }
+    if 2.0 * vh < 1.0 {
+        return v2;
+    }
+    if 3.0 * vh < 2.0 {
+        return v1 + (v2 - v1) * (0.6666666666666666 - vh) * 6.0;
+    }
+    v1
+}
+
+/// Ginza's `hslToRgb`.
+pub fn hsl_to_rgb(c: V3) -> V3 {
+    let [h, s, l] = c;
+    if s == 0.0 {
+        return [l, l, l];
+    }
+    let var2 = if l < 0.5 {
+        l * (1.0 + s)
+    } else {
+        (l + s) - (s * l)
+    };
+    let var1 = 2.0 * l - var2;
+    [
+        hsl_hue_conversion(var1, var2, h + 0.3333333333333333),
+        hsl_hue_conversion(var1, var2, h),
+        hsl_hue_conversion(var1, var2, h - 0.3333333333333333),
+    ]
+}
+
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn hsl_roundtrip() {
+        for c in [
+            [0.2, 0.5, 0.9],
+            [0.9, 0.1, 0.3],
+            [0.5, 0.5, 0.5],
+            [0.0, 1.0, 0.0],
+        ] {
+            let back = hsl_to_rgb(rgb_to_hsl(c));
+            for i in 0..3 {
+                assert!((back[i] - c[i]).abs() < 1e-4, "{c:?} -> {back:?}");
+            }
+        }
+    }
+
     use super::*;
 
     #[test]

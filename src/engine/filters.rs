@@ -1,12 +1,14 @@
-//! The 27 classic Instagram photo filters (+ Normal), ported from the decrypted
-//! GLSL in Instagram 7.1.0 (`libscrambler.so`). The shader for each filter is in
-//! `extracted/shaders/<Name>.glsl` once the extractor has run.
+//! The Instagram filters, ported from the decrypted GLSL in Instagram 7.1.0
+//! (`libscrambler.so`). The shader for each filter is in `extracted/shaders/<Name>.glsl`
+//! (photo filters) or `extracted/shaders/video/<Name>.glsl` (video filters) once the extractor has run.
 //!
 //! Every filter shader shares the same `main()`:
 //! ```glsl
 //! gl_FragColor = color * (1.0 - u_filterStrength) + filter(color) * u_filterStrength;
 //! ```
-//! `VIDEO_MODE` is always false here (photo mode), and the `LOW_END` device fix is a no-op.
+//! `VIDEO_MODE` (filled in by `preProcessShaderSource()`) is true when filtering video: the photo
+//! filters then skip their texture overlays (grain, metal, edge burn, glow) and some use a fixed
+//! vignette distance. The `LOW_END` device fix is a no-op here.
 
 use super::frame::Frame;
 use super::glsl::*;
@@ -17,6 +19,11 @@ use anyhow::Result;
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum FilterId {
     Normal,
+    // 2015 video filters that later became photo filters
+    Clarendon,
+    Gingham,
+    Moon,
+    // photo filters
     Lark,
     Reyes,
     Juno,
@@ -44,12 +51,27 @@ pub enum FilterId {
     Walden,
     Nineteen77,
     Kelvin,
+    // remaining video filters
+    Stinson,
+    Vesper,
+    Maven,
+    Ginza,
+    Skyline,
+    Dogpatch,
+    Brooklyn,
+    Helena,
+    Ashby,
+    Charmes,
 }
 
 impl FilterId {
-    /// Filter tray order of the 2015 Android app.
-    pub const ALL: [FilterId; 28] = [
+    /// Tray order: Normal, the three 2015 video filters that were promoted first, the photo
+    /// filters in the 7.x app order, then the rest of the video filters.
+    pub const ALL: [FilterId; 41] = [
         FilterId::Normal,
+        FilterId::Clarendon,
+        FilterId::Gingham,
+        FilterId::Moon,
         FilterId::Lark,
         FilterId::Reyes,
         FilterId::Juno,
@@ -77,11 +99,24 @@ impl FilterId {
         FilterId::Walden,
         FilterId::Nineteen77,
         FilterId::Kelvin,
+        FilterId::Stinson,
+        FilterId::Vesper,
+        FilterId::Maven,
+        FilterId::Ginza,
+        FilterId::Skyline,
+        FilterId::Dogpatch,
+        FilterId::Brooklyn,
+        FilterId::Helena,
+        FilterId::Ashby,
+        FilterId::Charmes,
     ];
 
     pub fn name(self) -> &'static str {
         match self {
             FilterId::Normal => "Normal",
+            FilterId::Clarendon => "Clarendon",
+            FilterId::Gingham => "Gingham",
+            FilterId::Moon => "Moon",
             FilterId::Lark => "Lark",
             FilterId::Reyes => "Reyes",
             FilterId::Juno => "Juno",
@@ -109,7 +144,37 @@ impl FilterId {
             FilterId::Walden => "Walden",
             FilterId::Nineteen77 => "1977",
             FilterId::Kelvin => "Kelvin",
+            FilterId::Stinson => "Stinson",
+            FilterId::Vesper => "Vesper",
+            FilterId::Maven => "Maven",
+            FilterId::Ginza => "Ginza",
+            FilterId::Skyline => "Skyline",
+            FilterId::Dogpatch => "Dogpatch",
+            FilterId::Brooklyn => "Brooklyn",
+            FilterId::Helena => "Helena",
+            FilterId::Ashby => "Ashby",
+            FilterId::Charmes => "Charmes",
         }
+    }
+
+    /// True for filters that shipped as video-only filters in the 7.1.0 app.
+    pub fn is_video_filter(self) -> bool {
+        matches!(
+            self,
+            FilterId::Clarendon
+                | FilterId::Gingham
+                | FilterId::Moon
+                | FilterId::Stinson
+                | FilterId::Vesper
+                | FilterId::Maven
+                | FilterId::Ginza
+                | FilterId::Skyline
+                | FilterId::Dogpatch
+                | FilterId::Brooklyn
+                | FilterId::Helena
+                | FilterId::Ashby
+                | FilterId::Charmes
+        )
     }
 
     /// The frame drawn when "border" is enabled. Filters without their own frame use the shared black one.
@@ -131,12 +196,13 @@ impl FilterId {
     }
 }
 
-/// Apply a filter at `strength` (0..1) to the whole frame.
-pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Frame> {
+/// Apply a filter at `strength` (0..1) to the whole frame. `video` selects the shaders' `VIDEO_MODE` path.
+pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32, video: bool) -> Result<Frame> {
     if id == FilterId::Normal || strength <= 0.0 {
         return Ok(src.clone());
     }
     let k = strength.min(1.0);
+    let photo = !video;
     macro_rules! run {
         ($f:expr) => {{
             let f = shader($f);
@@ -170,9 +236,25 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             })
         }
 
-        // --- Classic filters ---------------------------------------------------------
-        FilterId::Amaro => blackboard_filter(a, src, k, "amaro/map.png", "amaro/overlay_map.png"),
-        FilterId::Rise => blackboard_filter(a, src, k, "rise/map.png", "shared/overlay_map.png"),
+        // --- Classic photo filters ---------------------------------------------------
+        FilterId::Amaro | FilterId::Rise => {
+            let (map, overlay) = if id == FilterId::Amaro {
+                ("amaro/map.png", "amaro/overlay_map.png")
+            } else {
+                ("rise/map.png", "shared/overlay_map.png")
+            };
+            let map = a.get(map)?;
+            let overlay = a.get(overlay)?;
+            let blackboard = a.get("shared/blackboard.png")?;
+            run!(move |s, t, c| {
+                let mut texel = c;
+                if photo {
+                    let bb = add(blackboard.rgb(s, t), splat(grain(s, t, 10.0)));
+                    texel = overlay_2d_sample(texel, bb, overlay);
+                }
+                overlay_rgb(texel, map)
+            })
+        }
 
         FilterId::Brannan => {
             let map = a.get("brannan/map.png")?;
@@ -188,7 +270,7 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             run!(move |s, t, c| {
                 let mut texel = overlay_1d(c, map);
                 texel = mat3_mul(&SAT, texel);
-                let d = radial_d(s, t);
+                let d = if video { 0.3 } else { radial_d(s, t) };
                 let sampled = overlay_1d(texel, blowout);
                 let value = smoothstep(0.0, 1.0, d);
                 texel = mix3(sampled, texel, value);
@@ -215,7 +297,7 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
                 let mut texel = overlay_1d(c, curves);
                 let result = overlay.rgb(dot(DESAT, texel), 0.5);
                 texel = mat3_mul(&SAT, mix3(texel, result, 0.5));
-                let d = radial_d(s, t_inv);
+                let d = if video { 0.4 } else { radial_d(s, t_inv) };
                 let sampled = overlay_1d(texel, vignette);
                 let value = smoothstep(0.0, 1.25, d.powf(1.35) / 1.65);
                 texel = mix3(texel, sampled, value);
@@ -232,11 +314,15 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let gradient = a.get("hefe/gradient_map.png")?;
             let soft_light = a.get("hefe/soft_light_map.png")?;
             run!(move |s, t, c| {
-                let mut texel = mul(c, edge_burn.rgb(s, t));
+                let mut texel = c;
+                if photo {
+                    texel = mul(texel, edge_burn.rgb(s, t));
+                }
                 texel = overlay_rgb(texel, map);
                 let grad = gradient.rgb(dot([0.30, 0.59, 0.11], texel), 0.5);
                 let fin = overlay_2d_sample(texel, grad, soft_light);
-                overlay_2d_sample(fin, metal.rgb(s, t), soft_light)
+                let metal_sample = if video { splat(0.5) } else { metal.rgb(s, t) };
+                overlay_2d_sample(fin, metal_sample, soft_light)
             })
         }
 
@@ -245,7 +331,10 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let blowout = a.get("hudson/blowout.png")?;
             let overlay = a.get("shared/overlay_map.png")?;
             run!(move |s, t, c| {
-                let texel = overlay_2d_sample(c, blowout.rgb(s, t), overlay);
+                let mut texel = c;
+                if photo {
+                    texel = overlay_2d_sample(texel, blowout.rgb(s, t), overlay);
+                }
                 overlay_rgb(texel, map)
             })
         }
@@ -258,7 +347,14 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
         FilterId::LoFi => {
             let map = a.get("lo_fi/map.png")?;
             let vignette = a.get("lo_fi/vignette_map.png")?;
-            run!(move |s, t, c| overlay_2d(overlay_rgb(c, map), radial_d(s, t), vignette))
+            run!(move |s, t, c| {
+                let texel = overlay_rgb(c, map);
+                if photo {
+                    overlay_2d(texel, radial_d(s, t), vignette)
+                } else {
+                    texel
+                }
+            })
         }
 
         FilterId::Kelvin => {
@@ -278,9 +374,10 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
                 // curves
                 texel = overlay_1d(texel, map);
                 // glow with noise
-                let n = grain(s, t, 10.0);
-                let g = add(glow.rgb(s, t), splat(n));
-                texel = overlay_2d_sample(texel, g, overlay);
+                if photo {
+                    let g = add(glow.rgb(s, t), splat(grain(s, t, 10.0)));
+                    texel = overlay_2d_sample(texel, g, overlay);
+                }
                 // color
                 overlay_1d(texel, color_overlay)
             })
@@ -304,9 +401,12 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let overlay = a.get("shared/overlay_map.png")?;
             let soft_light = a.get("sierra/soft_light.png")?;
             run!(move |s, t, c| {
-                let v = add(vignette.rgb(s, t), splat(grain(s, t, 10.0)));
-                let mut texel = overlay_2d_sample(c, v, overlay);
-                texel = overlay_2d_sample(texel, smoke.rgb(s, t), soft_light);
+                let mut texel = c;
+                if photo {
+                    let v = add(vignette.rgb(s, t), splat(grain(s, t, 10.0)));
+                    texel = overlay_2d_sample(texel, v, overlay);
+                    texel = overlay_2d_sample(texel, smoke.rgb(s, t), soft_light);
+                }
                 overlay_1d(texel, map)
             })
         }
@@ -318,12 +418,17 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let black_overlay = a.get("shared/black_overlay_map.png")?;
             let soft_light = a.get("shared/soft_light_map.png")?;
             run!(move |s, t, c| {
-                let mut texel = overlay_2d(c, radial_d(s, t), black_overlay);
+                let mut texel = c;
+                if photo {
+                    texel = overlay_2d(texel, radial_d(s, t), black_overlay);
+                }
                 let rgb_prime = [0.1019, 0.0, 0.0];
                 let m = dot([0.3, 0.59, 0.11], texel) - 0.03058;
                 texel = mix3(texel, add(rgb_prime, splat(m)), 0.32);
-                texel = overlay_2d_sample(texel, metal.rgb(s, t), soft_light);
-                texel = mul(texel, edge_burn.rgb(s, t));
+                if photo {
+                    texel = overlay_2d_sample(texel, metal.rgb(s, t), soft_light);
+                    texel = mul(texel, edge_burn.rgb(s, t));
+                }
                 overlay_rgb(texel, map)
             })
         }
@@ -335,11 +440,16 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let overlay = a.get("toaster/overlay_map.png")?;
             let soft_light = a.get("toaster/soft_light_map.png")?;
             run!(move |s, t: f32, c| {
-                // Flip the y-component of staticTexCoord to match iOS
-                let metal_sample = metal.rgb(s, 1.0 - t);
-                let mut texel = overlay_2d_sample(c, metal_sample, soft_light);
+                let mut texel = c;
+                if photo {
+                    // Flip the y-component of staticTexCoord to match iOS
+                    let metal_sample = metal.rgb(s, 1.0 - t);
+                    texel = overlay_2d_sample(texel, metal_sample, soft_light);
+                }
                 texel = overlay_1d(texel, map);
-                texel = overlay_2d(texel, radial_d(s, t), overlay);
+                if photo {
+                    texel = overlay_2d(texel, radial_d(s, t), overlay);
+                }
                 overlay_1d(texel, color_shift)
             })
         }
@@ -365,7 +475,10 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
         FilterId::Walden => {
             let map = a.get("walden/map.png")?;
             let vignette = a.get("shared/vignette_map.png")?;
-            run!(move |s, t, c| overlay_2d(overlay_rgb(c, map), radial_d(s, t), vignette))
+            run!(move |s, t, c| {
+                let d = if video { 0.6 } else { radial_d(s, t) };
+                overlay_2d(overlay_rgb(c, map), d, vignette)
+            })
         }
 
         FilterId::Willow => {
@@ -375,20 +488,229 @@ pub fn apply(id: FilterId, a: &Assets, src: &Frame, strength: f32) -> Result<Fra
             let soft_light = a.get("willow/willowSoftLight100.png")?;
             let border = a.get("willow/borderTexture.png")?;
             let map = a.get("willow/willowMap.png")?;
-            run!(move |s, t, c| willow(s, t, c, glow, overlay, vignette, soft_light, border, map))
+            let tex = WillowTextures {
+                glow,
+                overlay,
+                vignette,
+                soft_light,
+                border,
+                map,
+            };
+            run!(move |s, t, c| willow(s, t, c, &tex, video))
         }
 
         FilterId::XPro2 => {
             let map = a.get("x_pro2/map.png")?;
             let vignette = a.get("shared/vignette_map_plus_darker.png")?;
             run!(move |s, t, c| {
-                let d = radial_d(s, t);
-                let sampled = overlay_1d(c, vignette);
-                let value = smoothstep(0.0, 1.25, d.powf(1.35) / 1.65);
-                overlay_1d(mix3(c, sampled, value), map)
+                let mut texel = c;
+                if photo {
+                    let d = radial_d(s, t);
+                    let sampled = overlay_1d(texel, vignette);
+                    let value = smoothstep(0.0, 1.25, d.powf(1.35) / 1.65);
+                    texel = mix3(texel, sampled, value);
+                }
+                overlay_1d(texel, map)
+            })
+        }
+
+        // --- Video filters (extracted/shaders/video/*.glsl) ----------------------------
+        FilterId::Ashby => {
+            let tonemap = a.get("video/ashby/tonemap.png")?;
+            let levels = a.get("video/ashby/levels.png")?;
+            run!(move |_s, _t, c| {
+                // look up luma map and do slight luma adjust
+                let luma = dot(REC709, c);
+                let adjust = tonemap.sample(luma, 0.5)[0];
+                let diff = 1.0 + adjust - luma;
+                let mut texel = mix3(c, mul(c, splat(diff)), 0.5);
+                // levels 2
+                texel = overlay_1d(texel, levels);
+                // slight saturation boost
+                mix3(texel, splat(dot(REC709, texel)), -0.1)
+            })
+        }
+
+        FilterId::Brooklyn | FilterId::Vesper => {
+            let key = if id == FilterId::Brooklyn {
+                "video/brooklyn/curves.png"
+            } else {
+                "video/vesper/map.png"
+            };
+            let map = a.get(key)?;
+            run!(move |_s, _t, c| overlay_1d(c, map))
+        }
+
+        FilterId::Charmes => {
+            let map = a.get("video/charmes/map.png")?;
+            run!(move |_s, _t, c| overlay_1d(min3(mul(c, splat(1.14)), 1.0), map))
+        }
+
+        FilterId::Clarendon => {
+            let map = a.get("video/clarendon/Glacial1.png")?;
+            let map2 = a.get("video/clarendon/Glacial2.png")?;
+            run!(move |_s, _t, c| {
+                // apply lgg curves
+                let mut texel = overlay_1d(c, map);
+                // darken shadows + saturation
+                let luma = dot(REC709, texel);
+                let shadow_coeff = 0.35 * (1.0 - luma).max(0.0);
+                let crushed = texel.map(|v| (2.0 * v - 1.0).max(0.0));
+                texel = mix3(texel, crushed, shadow_coeff);
+                texel = mix3(texel, splat(luma), -0.3);
+                // apply color curves
+                overlay_1d(texel, map2)
+            })
+        }
+
+        FilterId::Dogpatch => {
+            let map1 = a.get("video/dogpatch/curves1.png")?;
+            let lgg = a.get("video/dogpatch/curves_lgg.png")?;
+            run!(move |_s, _t, c| {
+                // exposure adjust B'=B*2^(EV/2.2), EV = 0.4
+                let mut texel = min3(mul(c, splat(1.1343)), 1.0);
+                texel = overlay_1d(texel, map1);
+                // desaturation
+                let luma = splat(dot([0.309, 0.609, 0.082], texel));
+                texel = mix3(texel, luma, 0.15);
+                // lift-gamma-gain
+                overlay_1d(texel, lgg)
+            })
+        }
+
+        FilterId::Gingham => {
+            let map = a.get("video/gingham/curves1.png")?;
+            let lgg_map = a.get("video/gingham/curves_lgg.png")?;
+            run!(move |_s, _t, c| {
+                let mut texel = min3(mul(c, splat(1.1343)), 1.0);
+                texel = overlay_1d(texel, map);
+                // color effects on shadows
+                let shadow_color = [0.956862, 0.0, 0.83529];
+                let luma = dot([0.309, 0.609, 0.082], texel);
+                let shadow_blend = mul(mul(splat(2.0), shadow_color), texel);
+                let shadow_amount = 0.6 * (1.0 - 4.0 * luma).max(0.0);
+                texel = mix3(texel, shadow_blend, shadow_amount);
+                // lift-gamma-gain + ranged saturation (less lgg on shadows)
+                let lgg = overlay_1d(texel, lgg_map);
+                mix3(texel, lgg, (0.8 + luma).min(1.0))
+            })
+        }
+
+        FilterId::Ginza => {
+            let map1 = a.get("video/ginza/curves1.png")?;
+            let map2 = a.get("video/ginza/curves2.png")?;
+            run!(move |_s, _t, c| {
+                let mut texel = overlay_1d(c, map1);
+                let hsl = rgb_to_hsl(texel);
+                let boosted =
+                    hsl_to_rgb([hsl[0], (hsl[1] * 1.16).min(1.0), (hsl[2] * 1.06).min(1.0)]);
+                texel = [
+                    texel[0] * 0.309 + boosted[0] * (1.0 - 0.309),
+                    texel[1] * 0.609 + boosted[1] * (1.0 - 0.609),
+                    texel[2] * 0.082 + boosted[2] * (1.0 - 0.082),
+                ];
+                overlay_1d(texel, map2)
+            })
+        }
+
+        FilterId::Helena => {
+            let map1 = a.get("video/helena/epic_1.png")?;
+            let map2 = a.get("video/helena/epic_2.png")?;
+            run!(move |_s, _t, c| {
+                // saturation boost
+                let luma = dot(REC709, c);
+                let mut texel = mix3(c, splat(luma), -0.17);
+                texel = overlay_1d(texel, map1);
+                // contrast boost - darken shadows with original luma
+                texel = mix3(texel, mul(texel, texel), 0.8 * (1.0 - luma));
+                // slight boost to highlights
+                texel = mix3(texel, mul(texel, splat(1.1)), (luma - 0.5).max(0.0));
+                overlay_1d(texel, map2)
+            })
+        }
+
+        FilterId::Maven => {
+            let map1 = a.get("video/maven/Lansdowne1.png")?;
+            let map2 = a.get("video/maven/Lansdowne2.png")?;
+            run!(move |_s, _t, c| {
+                let original = c;
+                let luma = dot(REC709, c);
+                let mut texel = mix3(c, splat(luma), -0.17);
+                // contrast boost - darken shadows
+                texel = mix3(texel, mul(texel, [0.5, 0.3, 0.3]), 0.8 * (1.0 - luma));
+                // slight boost to highlights
+                texel = min3(
+                    mix3(texel, mul(texel, [1.18, 1.15, 1.1]), (luma - 0.5).max(0.0)),
+                    1.0,
+                );
+                texel = overlay_1d(texel, map1);
+                texel = overlay_1d(texel, map2);
+                // tone down
+                mix3(texel, original, 0.1)
+            })
+        }
+
+        FilterId::Moon => {
+            let map1 = a.get("video/moon/curves1.png")?;
+            let map2 = a.get("video/moon/curves2.png")?;
+            run!(move |_s, _t, c| {
+                let mut texel = overlay_1d(c, map1);
+                let desat = splat(dot([0.7, 0.2, 0.1], texel));
+                texel = mix3(texel, desat, 0.79);
+                // channel-weighted bw conversion and exposure boost
+                texel = splat((1.2 * dot([0.2, 0.7, 0.1], texel)).min(1.0));
+                overlay_1d(texel, map2)
+            })
+        }
+
+        FilterId::Skyline => {
+            let map = a.get("video/skyline/curves.png")?;
+            run!(move |_s, _t, c| {
+                // Exposure adjust B'=B*2^(EV/2.2), EV = 0.5
+                let mut texel = min3(mul(c, splat(1.1)), 1.0);
+                texel = overlay_1d(texel, map);
+                let highlight_color = [1.0, 1.0, 0.043137];
+                let shadow_color = [0.97254, 0.486274, 0.0313725];
+                let luma = dot([0.309, 0.609, 0.082], texel);
+                // screen blend shadows, linear blend highlights
+                let shadow_blend = [
+                    1.0 - (1.0 - shadow_color[0]) * (1.0 - texel[0]),
+                    1.0 - (1.0 - shadow_color[1]) * (1.0 - texel[1]),
+                    1.0 - (1.0 - shadow_color[2]) * (1.0 - texel[2]),
+                ];
+                let highlight_blend = add(highlight_color, texel.map(|v| 2.0 * v - 1.0));
+                let highlight_amount = 0.008 * (luma - 0.15);
+                let shadow_amount = 0.07 * (1.0 - 3.0 * luma).max(0.0);
+                texel = mix3(
+                    mix3(texel, highlight_blend, highlight_amount),
+                    shadow_blend,
+                    shadow_amount,
+                );
+                // final saturation pass
+                mix3(texel, splat(luma), -0.225)
+            })
+        }
+
+        FilterId::Stinson => {
+            let map = a.get("video/stinson/curves.png")?;
+            run!(move |_s, _t, c| {
+                // exposure adjust B'=B*2^(EV/2.2), EV = 0.3
+                let mut texel = min3(mul(c, splat(1.099)), 1.0);
+                texel = overlay_1d(texel, map);
+                // ranged saturation: slight decrease in highlights/midtones, increase in shadows
+                let luma = dot([0.309, 0.609, 0.082], texel);
+                let mix_coeff = mix(0.1, -0.09, (1.0 - luma * 2.0).min(1.0));
+                mix3(texel, splat(luma), mix_coeff)
             })
         }
     }
+}
+
+const REC709: V3 = [0.2126, 0.7152, 0.0722];
+
+#[inline]
+fn min3(v: V3, m: f32) -> V3 {
+    v.map(|x| x.min(m))
 }
 
 /// Pins a closure to the `filter(s, t, color)` signature so its argument types are inferred.
@@ -408,56 +730,44 @@ fn bottom_fill(texel: V3, grad_coord: f32, opacity: f32) -> V3 {
     add(mul(splat(op), grad_blend), mul(splat(1.0 - op), texel))
 }
 
-/// Amaro and Rise share one shader: noisy blackboard overlay, then RGB curves.
-fn blackboard_filter(a: &Assets, src: &Frame, k: f32, map: &str, overlay: &str) -> Result<Frame> {
-    let map = a.get(map)?;
-    let overlay = a.get(overlay)?;
-    let blackboard = a.get("shared/blackboard.png")?;
-    Ok(src.map_pixels(|s, t, c| {
-        let bb = add(blackboard.rgb(s, t), splat(grain(s, t, 10.0)));
-        let texel = overlay_2d_sample(c, bb, overlay);
-        mix3(c, overlay_rgb(texel, map), k)
-    }))
+struct WillowTextures<'a> {
+    glow: &'a Lut,
+    overlay: &'a Lut,
+    vignette: &'a Lut,
+    soft_light: &'a Lut,
+    border: &'a Lut,
+    map: &'a Lut,
 }
 
-#[allow(clippy::too_many_arguments)]
 #[inline]
-fn willow(
-    s: f32,
-    t: f32,
-    c: V3,
-    glow: &Lut,
-    overlay: &Lut,
-    vignette: &Lut,
-    soft_light: &Lut,
-    border: &Lut,
-    map: &Lut,
-) -> V3 {
+fn willow(s: f32, t: f32, c: V3, tx: &WillowTextures, video: bool) -> V3 {
     // Desaturate
     let mut texel = splat(dot(c, [0.299, 0.587, 0.114]));
-    // Overlay the glow map (note: glow is the *base*, the photo is the blend)
-    let g = add(glow.rgb(s, t), splat(grain(s, t, 8.0)));
-    texel = overlay_2d_sample(g, texel, overlay);
-    // Soft light the vignette, with a 20/1024 px border shade on each edge
-    const EDGE: f32 = 0.01953125;
-    let mut shade = [0.0f32; 3];
-    let mut edge = |n: f32| shade = add(shade, border.rgb(n, 0.5));
-    if s <= EDGE {
-        edge(s / EDGE);
+    if !video {
+        // Overlay the glow map (note: glow is the *base*, the photo is the blend)
+        let g = add(tx.glow.rgb(s, t), splat(grain(s, t, 8.0)));
+        texel = overlay_2d_sample(g, texel, tx.overlay);
+        // Soft light the vignette, with a 20/1024 px border shade on each edge
+        const EDGE: f32 = 0.01953125;
+        let mut shade = [0.0f32; 3];
+        let mut edge = |n: f32| shade = add(shade, tx.border.rgb(n, 0.5));
+        if s <= EDGE {
+            edge(s / EDGE);
+        }
+        if s >= 1.0 - EDGE {
+            edge((1.0 - s) / EDGE);
+        }
+        if t <= EDGE {
+            edge(t / EDGE);
+        }
+        if t >= 1.0 - EDGE {
+            edge((1.0 - t) / EDGE);
+        }
+        let v = add(tx.vignette.rgb(s, t), shade);
+        texel = overlay_2d_sample(v, texel, tx.soft_light);
     }
-    if s >= 1.0 - EDGE {
-        edge((1.0 - s) / EDGE);
-    }
-    if t <= EDGE {
-        edge(t / EDGE);
-    }
-    if t >= 1.0 - EDGE {
-        edge((1.0 - t) / EDGE);
-    }
-    let v = add(vignette.rgb(s, t), shade);
-    texel = overlay_2d_sample(v, texel, soft_light);
     // Curves (monochrome at this point, so one lookup)
-    map.rgb(texel[0], 0.5)
+    tx.map.rgb(texel[0], 0.5)
 }
 
 /// Composite the filter's frame (alpha-over, stretched to the image like the GL quad).
